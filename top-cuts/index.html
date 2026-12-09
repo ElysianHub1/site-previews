@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Top Cuts Salon</title>
+<meta name="description" content="Top Cuts Salon at 33505 Pacific Hwy S Ste B, Federal Way, WA. Haircuts for women, men and kids, color and root touch-ups. Call (253) 754-6810.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a friendly family salon: cheerful, quick, for every age
+   IDEA   the salon's appointment card and price list, in its own plum and sunflower
+   PICTURE three photos (women, men, kids) stepping down out of the plum band, one per chair
+   COLOUR white, plum #3b1d4a in full-width bands, lilac #f1e8f4, sunflower #ffcc4d for calls to act
+   TYPE   Gabarito 800 (display) + Figtree (text)
+   LAYOUT laptop: name left and visit details right across the plum band, three photos overlapping its lower edge;
+          phone: name, call, photos in a row, details */
+:root{color-scheme:light;--bg:#fff;--ink:#1f1724;--mute:#6b6170;--line:#e7dfea;--plum:#3b1d4a;--plum2:#2a1336;--lilac:#f1e8f4;--sun:#ffcc4d;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.4vw,54px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(64px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;font:700 16px Figtree,sans-serif;text-decoration:none;background:var(--sun);color:var(--ink);border:2px solid var(--sun);border-radius:12px;transition:background .15s}
+.btn:hover{background:#ffd86f;border-color:#ffd86f}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btn.pl{background:var(--plum);border-color:var(--plum);color:#fff}
+.btn.pl:hover{background:#52296a}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.pv{background:var(--plum2);color:#e5dbe9;font-size:13px;text-align:center;padding:7px var(--gut)}
+.pv a{color:#fff}
+.top{position:sticky;top:0;z-index:20;background:var(--plum);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font:800 26px/1 Gabarito,sans-serif;text-decoration:none;margin-right:auto;letter-spacing:-.02em}
+.logo span{color:var(--sun)}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;font-size:15px;font-weight:500;color:#d9cbe0}
+.top nav a:hover{color:#fff}
+.top .btn{height:42px;padding:0 18px;font-size:15px}
+
+.hero{background:linear-gradient(var(--plum) 0 72%,var(--bg) 72% 100%);color:#fff}
+.hero .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:end;padding-top:clamp(44px,6vw,84px);padding-bottom:clamp(36px,4vw,56px)}
+.hero h1{font-size:clamp(60px,8.6vw,120px);line-height:.92}
+.hero .lede{font-size:19px;color:#e2d6e8;max-width:30em;margin:20px 0 28px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:#fff;color:var(--ink);border-radius:16px;padding:24px 26px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;font-size:15px}
+.card dt{color:var(--mute)}
+.card dd{margin:0;font-weight:600}
+.card a{text-decoration:none}
+.chairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.chairs figure{margin:0}
+.chairs img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.chairs figcaption{color:var(--ink);font:800 22px/1.2 Gabarito,sans-serif;padding-top:12px}
+.chairs figcaption span{display:block;font:400 15px Figtree,sans-serif;color:var(--mute)}
+
+.ph2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:36px}
+.ph2 p{font-size:18px;color:var(--mute)}
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.pc{background:var(--lilac);border-radius:16px;padding:24px}
+.pc h3{font-size:24px;margin-bottom:8px}
+.pc ul{list-style:none;margin:0;padding:0}
+.pc li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid rgba(59,29,74,.14);font-size:15.5px}
+.pc li b{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+
+.plum{background:var(--plum);color:#fff}
+.rv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.rv .big{font:800 clamp(110px,13vw,190px)/.8 Gabarito,sans-serif;color:var(--sun);letter-spacing:-.04em}
+.rv .big+p{font-size:22px;font-weight:600;margin-top:16px;max-width:16em}
+.rv .s{color:#d9cbe0;margin-top:10px;font-size:15px}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 16px;font-weight:600}
+.chips li span{color:var(--sun);margin-left:8px;font-variant-numeric:tabular-nums}
+.rv h3{font-size:26px;margin-bottom:18px}
+
+.gh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.gh p{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid button{display:block;width:100%;padding:0;border:0;background:var(--lilac);aspect-ratio:3/2;overflow:hidden;cursor:zoom-in;border-radius:14px}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid button:hover img{transform:scale(1.04)}
+
+.lil{background:var(--lilac)}
+.visit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.addr{font-size:20px;font-weight:700;line-height:1.45;margin:22px 0 4px}
+.tel{font-size:20px;font-weight:700;color:var(--plum);text-decoration:none}
+table{width:100%;border-collapse:collapse;margin:26px 0 28px}
+td{padding:10px 0;border-bottom:1px solid rgba(59,29,74,.15)}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.today td{font-weight:700;color:var(--plum)}
+tr.closed td:last-child{color:var(--mute)}
+.map{position:relative;min-height:460px;border-radius:16px;overflow:hidden;background:#e5d8ea}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{background:var(--plum2);color:#cdbfd4;padding:52px 0 34px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer .logo{color:#fff}
+footer h4{margin:0 0 10px;color:#fff;font-size:15px;font-weight:700}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .fine{margin-top:40px;padding-top:18px;border-top:1px solid #463152;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#a593ad}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(30,14,38,.94);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:86vh}
+.callbar{display:none}
+@media(max-width:1000px){.prices{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .top nav{display:none}
+  .hero{background:linear-gradient(var(--plum) 0 80%,var(--bg) 80% 100%)}
+  .hero .head,.ph2,.rv,.visit{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .map{min-height:340px}
+}
+@media(max-width:600px){
+  .top .btn{display:none}
+  .chairs{gap:8px}
+  .chairs img{border-radius:10px}
+  .chairs figcaption{font-size:16px}
+  .chairs figcaption span{display:none}
+  .prices{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{height:56px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+  .callbar a:first-child{background:var(--sun);color:var(--ink)}
+  .callbar a:last-child{background:var(--plum2);color:#fff}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview designed for Top Cuts Salon by AA Web Design (<a href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the salon's official website.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#">Top <span>Cuts</span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#photos">Photos</a><a href="#visit">Hours</a></nav>
+  <a class="btn" href="tel:+12537546810">Call to book</a>
+</div></header>
+
+<section class="hero">
+  <div class="wrap head">
+    <div>
+      <h1>Top Cuts Salon</h1>
+      <p class="lede">Haircuts and color for the whole family in Federal Way. Quick, friendly and done right, from first haircuts to root touch-ups.</p>
+      <div class="acts"><a class="btn" href="tel:+12537546810">Call (253) 754-6810</a><a class="btn line" href="#services">See prices</a></div>
+    </div>
+    <div class="card">
+      <h3 id="todayH">Open today</h3>
+      <dl>
+        <dt>Hours</dt><dd id="today">10 AM – 7 PM</dd>
+        <dt>Address</dt><dd>33505 Pacific Hwy S, Ste B<br>Federal Way, WA 98003</dd>
+        <dt>Phone</dt><dd><a href="tel:+12537546810">(253) 754-6810</a></dd>
+        <dt>Google</dt><dd>4.7 from 170 reviews</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="wrap chairs">
+    <figure><img src="https://images.unsplash.com/photo-1700760934268-8aa0ef52ce0a?auto=format&fit=crop&w=800&q=70" alt="Stylist cutting a woman's hair"><figcaption>Women<span>Cuts, color and blowouts</span></figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1657105052497-f996284ffff8?auto=format&fit=crop&w=800&q=70" alt="Stylist trimming a man's hair with shears and a comb"><figcaption>Men<span>Short cuts with a hot towel finish</span></figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1704072650662-76df3af134a7?auto=format&fit=crop&w=800&q=70" alt="Young boy getting a haircut"><figcaption>Kids<span>First haircuts welcome</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="band" id="services"><div class="wrap">
+  <div class="ph2"><h2>Services and prices</h2><p>Most cuts take about 20 to 30 minutes. Bring a photo of what you want and we'll match it.</p></div>
+  <div class="prices" id="prices"></div>
+  <p class="note">Sample prices for this preview. Color prices depend on length and thickness.</p>
+</div></section>
+
+<section class="band plum"><div class="wrap rv">
+  <div>
+    <div class="big">42</div>
+    <p>Google reviews mention the friendly staff</p>
+    <p class="s">4.7 stars from 170 reviews on the salon's Google listing.</p>
+  </div>
+  <div>
+    <h3>Other things clients mention</h3>
+    <ul class="chips" id="chips"></ul>
+  </div>
+</div></section>
+
+<section class="band" id="photos"><div class="wrap">
+  <div class="gh"><h2>Around the salon</h2><p>Select a photo to see it larger.</p></div>
+  <div class="grid" id="gal"></div>
+</div></section>
+
+<section class="band lil" id="visit"><div class="wrap visit">
+  <div>
+    <h2>Visit Top Cuts</h2>
+    <p class="addr">33505 Pacific Hwy S, Ste B<br>Federal Way, WA 98003</p>
+    <a class="tel" href="tel:+12537546810">(253) 754-6810</a>
+    <table id="hours" aria-label="Opening hours"></table>
+    <div class="acts"><a class="btn pl" href="tel:+12537546810">Call to book</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=33505+Pacific+Hwy+S+Ste+B,+Federal+Way,+WA+98003" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map showing Top Cuts Salon" src="https://www.google.com/maps?q=Top+Cuts+Salon,+33505+Pacific+Hwy+S,+Federal+Way,+WA+98003&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#">Top <span style="color:var(--sun)">Cuts</span> Salon</a><p style="margin-top:12px;max-width:24em">Family hair salon on Pacific Highway South in Federal Way.</p></div>
+    <div><h4>Visit</h4><p>33505 Pacific Hwy S, Ste B<br>Federal Way, WA 98003</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12537546810">(253) 754-6810</a></p></div>
+    <div><h4>Hours</h4><p>Tue–Fri 10–7, Sat 9–6<br>Sun 10–5, Mon closed</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> Top Cuts Salon</span><span>Preview by AA Web Design</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12537546810">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=33505+Pacific+Hwy+S+Ste+B,+Federal+Way,+WA+98003" target="_blank" rel="noopener">Directions</a></nav>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""></div>
+<!-- Photos: Unsplash (free license). -->
+
+<script>
+{
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+  const P = [
+    ['Women', [['Haircut','$35'],['Wash, cut and blow-dry','$45'],['Blowout','$30'],['Bang trim','$10']]],
+    ['Men', [['Haircut','$22'],['Cut with hot towel','$27'],['Beard trim','$10'],['Seniors','$18']]],
+    ['Kids', [['Kids’ cut, 12 and under','$18'],['First haircut','$18'],['Teen cut','$22']]],
+    ['Color', [['Root touch-up','$55+'],['All-over color','$75+'],['Highlights','$90+'],['Head massage add-on','$10']]]
+  ];
+  document.getElementById('prices').innerHTML = P.map(g => `<div class="pc"><h3>${g[0]}</h3><ul>${g[1].map(i => `<li>${i[0]}<b>${i[1]}</b></li>`).join('')}</ul></div>`).join('');
+
+  const C = [['Kid-friendly',6],['Haircut quality',5],['Lovely staff',5],['Men’s haircuts',3],['Funny staff',3],['Fast haircuts',2],['Minimal wait',2],['Hot towel',2],['Head massage',2]];
+  document.getElementById('chips').innerHTML = C.map(c => `<li>${c[0]}<span>${c[1]}</span></li>`).join('');
+
+  const G = [['1634449571010-02389ed0f9b0','Stylist cutting a client’s hair'],['1580618672591-eb180b1a973f','Blow-dry with a round brush'],['1648313143853-aa913f6ad44a','Hair wash at the shampoo bowl'],['1595475884562-073c30d45670','Brushes, scissors and a tinting brush'],['1637613345105-e6e721ffa9d4','Man getting a haircut'],['1781450090585-1a511b7066d9','Salon chairs and mirrors']];
+  document.getElementById('gal').innerHTML = G.map(g => `<button type="button"><img loading="lazy" src="${U(g[0], 800)}" alt="${g[1]}"></button>`).join('');
+
+  const H = [[2,'Tuesday','10 AM – 7 PM'],[3,'Wednesday','10 AM – 7 PM'],[4,'Thursday','10 AM – 7 PM'],[5,'Friday','10 AM – 7 PM'],[6,'Saturday','9 AM – 6 PM'],[0,'Sunday','10 AM – 5 PM'],[1,'Monday','Closed']];
+  const d = new Date().getDay();
+  document.getElementById('hours').innerHTML = H.map(h => `<tr class="${h[0] === d ? 'today ' : ''}${h[2] === 'Closed' ? 'closed' : ''}"><td>${h[1]}</td><td>${h[2]}</td></tr>`).join('');
+  const t = H.find(h => h[0] === d);
+  if (t[2] === 'Closed') { document.getElementById('todayH').textContent = 'Closed today'; document.getElementById('today').textContent = 'Back Tuesday, 10 AM – 7 PM'; }
+  else document.getElementById('today').textContent = t[2];
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  const lb = document.getElementById('lb'), big = lb.querySelector('img');
+  document.querySelectorAll('#gal button').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'); big.src = i.src.replace(/w=\d+/, 'w=1600'); big.alt = i.alt; lb.classList.add('on'); }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+}
+</script>
+</body>
+</html>

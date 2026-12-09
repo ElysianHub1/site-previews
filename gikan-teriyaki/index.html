@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gikan Teriyaki</title>
+<meta name="description" content="Gikan Teriyaki at 900 Meridian Ave E Ste 8A, Milton, WA. Chicken teriyaki, garlic chicken, chicken katsu, tempura shrimp, fried rice and gyoza. Dine in or take out. Call (253) 952-2333.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a family teriyaki counter: quick, warm, generous
+   IDEA   the shop's counter menu board and its paper takeout ticket
+   PICTURE a glazed teriyaki bowl bleeding off the left edge, the name on a charcoal panel beside it
+   COLOUR rice white #fbfaf6, charcoal #1c1a19, persimmon #c8431c, sesame #efe5d4
+   TYPE   Zen Kaku Gothic New 900 (signage) + Zen Kaku Gothic New 400/500 (text)
+   LAYOUT laptop: photo left to the edge, charcoal panel right with name, hours and call;
+          phone: photo, name, call, hours */
+:root{color-scheme:light;--bg:#fbfaf6;--ink:#1c1a19;--mute:#6a625a;--line:#e6dfd3;--char:#1c1a19;--pers:#c8431c;--pers2:#a93812;--ses:#efe5d4;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.2vw,50px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(64px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;font:700 16px "Zen Kaku Gothic New",sans-serif;text-decoration:none;background:var(--pers);color:#fff;border:2px solid var(--pers);transition:background .15s}
+.btn:hover{background:var(--pers2);border-color:var(--pers2)}
+.btn.line{background:transparent;border-color:rgba(255,255,255,.6)}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btn.dk{background:var(--ink);border-color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pers);outline-offset:3px}
+.pv{background:#000;color:#ddd;font-size:13px;text-align:center;padding:7px var(--gut)}
+.pv a{color:#fff}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:900 24px/1 "Zen Kaku Gothic New",sans-serif;text-decoration:none;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--pers);display:block}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute)}
+.top nav a:hover{color:var(--ink)}
+.top .btn{height:42px;padding:0 18px;font-size:15px}
+
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--char);color:#fff;min-height:min(calc(100svh - 110px),720px)}
+.hero figure{margin:0;position:relative;min-height:420px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel{padding:clamp(36px,5vw,72px) max(5vw,16px) clamp(36px,5vw,72px) clamp(28px,4vw,64px);display:flex;flex-direction:column;justify-content:center;gap:24px;max-width:620px}
+.hero h1{font-size:clamp(52px,6.4vw,92px);line-height:.95}
+.hero .lede{font-size:18px;color:#d9d3cb;max-width:28em}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.ticket{background:var(--ses);color:var(--ink);padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;font-size:15px;border-top:3px dashed rgba(28,26,25,.35)}
+.ticket dt{color:var(--mute)}
+.ticket dd{margin:0;font-weight:700}
+.ticket a{text-decoration:none}
+
+.mh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:12px}
+.mh p{font-size:18px;color:var(--mute)}
+.cat{margin-top:48px}
+.cat>h3{font-size:28px;display:flex;align-items:center;gap:14px;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:22px}
+.cat>h3::after{content:"";flex:1;height:0}
+.cat>h3 span{font:500 15px "Zen Kaku Gothic New",sans-serif;color:var(--mute)}
+.dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.dish{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#fff;border:1px solid var(--line)}
+.dish .ph{position:relative;min-height:190px;background:var(--ses)}
+.dish .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dish .tx{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.dish h4{font-size:22px}
+.dish p{color:var(--mute);font-size:15px}
+.tag{align-self:flex-start;background:var(--ses);color:var(--ink);font-size:13px;font-weight:700;padding:3px 9px}
+.tag.hot{background:var(--pers);color:#fff}
+.plain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:16px}
+.plain div{padding:14px 0;border-bottom:1px solid var(--line)}
+.plain b{font-size:18px;font-weight:700}
+.plain p{color:var(--mute);font-size:15px}
+.note{margin-top:30px;font-size:14px;color:var(--mute)}
+
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--char)}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover}
+
+.ses{background:var(--ses)}
+.story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.story .big{font:900 clamp(88px,10vw,140px)/.85 "Zen Kaku Gothic New",sans-serif;color:var(--pers)}
+.story .big+p{font-size:18px;font-weight:700;margin-top:12px}
+.story .txt p{font-size:18px;margin-bottom:16px;max-width:36em}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(28,26,25,.2)}
+.how b{display:block;font-size:19px;font-weight:900}
+.how span{color:var(--mute);font-size:15px}
+
+.visit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.addr{font-size:20px;font-weight:700;line-height:1.45;margin:22px 0 4px}
+.tel{font-size:20px;font-weight:700;color:var(--pers);text-decoration:none}
+table{width:100%;border-collapse:collapse;margin:26px 0 28px}
+td{padding:10px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.today td{font-weight:700;color:var(--pers)}
+tr.closed td:last-child{color:var(--mute)}
+.map{position:relative;min-height:460px;background:var(--ses)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{background:var(--char);color:#c9c2b8;padding:52px 0 34px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer .logo{color:#fff}
+footer h4{margin:0 0 10px;color:#fff;font-size:15px;font-weight:700}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .fine{margin-top:40px;padding-top:18px;border-top:1px solid #36322f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#958d83}
+.callbar{display:none}
+@media(max-width:1000px){.dishes{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .top nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero figure{min-height:300px}
+  .panel{max-width:none;padding:36px var(--gut) 44px}
+  .mh,.story,.visit{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr}
+  .map{min-height:340px}
+}
+@media(max-width:600px){
+  .top .btn{display:none}
+  .dish{grid-template-columns:120px minmax(0,1fr)}
+  .dish .ph{min-height:0}
+  .dish .tx{padding:14px 16px}
+  .dish h4{font-size:19px}
+  .plain{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr;gap:14px}
+  footer .cols{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{height:56px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+  .callbar a:first-child{background:var(--pers);color:#fff}
+  .callbar a:last-child{background:var(--char);color:#fff}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview designed for Gikan Teriyaki by AA Web Design (<a href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the restaurant's official website.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><i aria-hidden="true"></i>Gikan Teriyaki</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Hours</a></nav>
+  <a class="btn" href="tel:+12539522333">Call for pickup</a>
+</div></header>
+
+<section class="hero">
+  <figure><img src="https://images.unsplash.com/photo-1791386804677-815379da3e2e?auto=format&fit=crop&w=1600&q=70" alt="Bowl of chicken teriyaki over rice with green onions and sesame"></figure>
+  <div class="panel">
+    <h1>Gikan Teriyaki</h1>
+    <p class="lede">Family-owned teriyaki on Meridian Avenue in Milton for nearly 20 years. Dine in, or call ahead and pick it up hot.</p>
+    <div class="acts"><a class="btn" href="tel:+12539522333">Call (253) 952-2333</a><a class="btn line" href="#menu">See the menu</a></div>
+    <dl class="ticket">
+      <dt>Today</dt><dd id="today">11 AM – 9 PM</dd>
+      <dt>Where</dt><dd>900 Meridian Ave E, Ste 8A, Milton</dd>
+      <dt>Google</dt><dd>4.0 from 138 reviews</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="menu"><div class="wrap">
+  <div class="mh"><h2>The menu</h2><p>Grilled teriyaki, crispy katsu and tempura, and wok-fried rice. Tags show the dishes guests mention most in their reviews.</p></div>
+  <div id="cats"></div>
+  <p class="note">Menu on this preview is based on dishes guests mention. Prices and the full menu are at the counter or by phone at (253) 952-2333.</p>
+</div></section>
+
+<div class="strip">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1769610712810-ec91babfccd3?auto=format&fit=crop&w=600&q=70" alt="Dumplings cooking in a pan">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1791386797753-52e421960216?auto=format&fit=crop&w=600&q=70" alt="Chopsticks lifting glazed chicken from a bowl of rice">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1788603907442-253dd51b1aec?auto=format&fit=crop&w=600&q=70" alt="Fried rice with vegetables">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1761314025807-34cfab3c18e6?auto=format&fit=crop&w=600&q=70" alt="Fried seafood and vegetables with rice">
+</div>
+
+<section class="band ses" id="about"><div class="wrap story">
+  <div>
+    <div class="big">20</div>
+    <p>years of teriyaki at this spot, almost</p>
+  </div>
+  <div class="txt">
+    <p>Gikan Teriyaki has been serving Milton from the same counter on Meridian Avenue for nearly two decades. It's a small, family-run place that has fed a lot of Milton families.</p>
+    <p>Stop in for lunch, sit down with the family for dinner, or call your order in on the way home.</p>
+    <div class="how">
+      <div><b>Dine in</b><span>Sit down and eat it fresh off the grill.</span></div>
+      <div><b>Take out</b><span>Call ahead and it's ready when you arrive.</span></div>
+      <div><b>Closed Sun and Mon</b><span>Open Tuesday to Saturday, 11 to 9.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="visit"><div class="wrap visit">
+  <div>
+    <h2>Find us in Milton</h2>
+    <p class="addr">900 Meridian Ave E, Ste 8A<br>Milton, WA 98354</p>
+    <a class="tel" href="tel:+12539522333">(253) 952-2333</a>
+    <table id="hours" aria-label="Opening hours"></table>
+    <div class="acts"><a class="btn" href="tel:+12539522333">Call for pickup</a><a class="btn dk" href="https://www.google.com/maps/dir/?api=1&destination=900+Meridian+Ave+E+Ste+8A,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map showing Gikan Teriyaki" src="https://www.google.com/maps?q=Gikan+Teriyaki,+900+Meridian+Ave+E,+Milton,+WA+98354&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#"><i aria-hidden="true"></i>Gikan Teriyaki</a><p style="margin-top:12px;max-width:24em">Family-owned teriyaki in Milton, Washington.</p></div>
+    <div><h4>Visit</h4><p>900 Meridian Ave E, Ste 8A<br>Milton, WA 98354</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12539522333">(253) 952-2333</a></p></div>
+    <div><h4>Hours</h4><p>Tue–Sat 11 AM – 9 PM<br>Sun–Mon closed</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> Gikan Teriyaki</span><span>Preview by AA Web Design</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12539522333">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=900+Meridian+Ave+E+Ste+8A,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a></nav>
+<!-- Photos: Unsplash (free license). -->
+
+<script>
+{
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+  const CATS = [
+    ['Teriyaki', 'Grilled and glazed, served with rice', [
+      ['Chicken teriyaki','Grilled chicken in sweet, savoury teriyaki glaze over steamed rice.','1636401870585-a8852371e84a',9],
+      ['Garlic chicken','Chicken tossed in a garlicky glaze with rice.','1724441980118-741eaf55b0f8',2]]],
+    ['Katsu and tempura', 'Fried crisp to order', [
+      ['Chicken katsu','Panko-breaded chicken cutlet, fried golden and crisp.','1770966666361-b448e634e163',4],
+      ['Tempura shrimp','Light, crunchy battered shrimp with dipping sauce.','1795841686063-8546f1b7e7cf',2]]],
+    ['From the wok', 'Hot and fast', [
+      ['Fried rice','Wok-fried rice with egg and vegetables.','1603133872878-684f208fb84b',9],
+      ['Gyoza','Pan-fried dumplings with dipping sauce.','1738681336104-608b4e7dc3b0',2]],
+      [['Cashew chicken','Chicken, vegetables and cashews in a savoury sauce.',2],['House salad','Crisp salad with the house dressing guests keep asking about.',4]]]
+  ];
+  const tag = n => `<span class="tag${n >= 9 ? ' hot' : ''}">Mentioned in ${n} reviews</span>`;
+  document.getElementById('cats').innerHTML = CATS.map(c => `
+    <div class="cat"><h3>${c[0]} <span>${c[1]}</span></h3>
+      <div class="dishes">${c[2].map(d => `<article class="dish"><div class="ph"><img loading="lazy" src="${U(d[2], 700)}" alt="${d[0]}"></div><div class="tx"><h4>${d[0]}</h4><p>${d[1]}</p>${tag(d[3])}</div></article>`).join('')}</div>
+      ${c[3] ? `<div class="plain">${c[3].map(p => `<div><b>${p[0]}</b><p>${p[1]}</p></div>`).join('')}</div>` : ''}
+    </div>`).join('');
+
+  const H = [[2,'Tuesday','11 AM – 9 PM'],[3,'Wednesday','11 AM – 9 PM'],[4,'Thursday','11 AM – 9 PM'],[5,'Friday','11 AM – 9 PM'],[6,'Saturday','11 AM – 9 PM'],[0,'Sunday','Closed'],[1,'Monday','Closed']];
+  const d = new Date().getDay();
+  document.getElementById('hours').innerHTML = H.map(h => `<tr class="${h[0] === d ? 'today ' : ''}${h[2] === 'Closed' ? 'closed' : ''}"><td>${h[1]}</td><td>${h[2]}</td></tr>`).join('');
+  const t = H.find(h => h[0] === d);
+  document.getElementById('today').textContent = t[2] === 'Closed' ? 'Closed today. Open Tue–Sat 11 AM – 9 PM' : t[2];
+  document.getElementById('y').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>

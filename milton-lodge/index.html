@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Milton Lodge Bar and Grill</title>
+<meta name="description" content="Milton Lodge Bar and Grill at 7320 Pacific Hwy E, Milton, WA. Wings, burgers, fish and chips, tacos, breakfast and a full bar. Taco Tuesday and Friday fish and chips. Call (253) 922-4277.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a neighbourhood roadhouse: warm, generous, no fuss
+   IDEA   the printed pub menu and the lodge's painted sign, in Northwest evergreen
+   PICTURE a full-width strip of the bar and the food under the sign, then a menu full of plates
+   COLOUR evergreen #183a2c in big bands, white menu paper, sage #edf0ea, mustard #f2b134 for calls to act
+   TYPE   Zilla Slab 700 (signage) + Work Sans (text)
+   LAYOUT laptop: name and details across the top of an evergreen band, photo strip beneath;
+          phone: name, buttons, photo strip, details */
+:root{color-scheme:light;--bg:#fff;--ink:#1a1d1a;--mute:#5b625c;--line:#dfe3dc;--green:#183a2c;--green2:#0f281e;--sage:#edf0ea;--mus:#f2b134;--soft:#c9d8cf;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Zilla Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,4.6vw,56px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(64px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;font:600 16px "Work Sans",sans-serif;text-decoration:none;background:var(--mus);color:var(--ink);border:2px solid var(--mus);border-radius:3px;transition:background .15s}
+.btn:hover{background:#ffc551;border-color:#ffc551}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+.btn.green{background:var(--green);border-color:var(--green);color:#fff}
+.btn.green:hover{background:#24503e}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mus);outline-offset:2px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--green);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font:700 26px/1 "Zilla Slab",serif;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--soft)}
+.top nav a:hover{color:#fff}
+.top .btn{height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:end;padding-top:clamp(44px,6vw,80px);padding-bottom:clamp(36px,4vw,56px)}
+.hero h1{font-size:clamp(64px,10vw,136px);line-height:.9;letter-spacing:-.02em}
+.hero .lede{font-size:19px;color:var(--soft);max-width:30em;margin:22px 0 28px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.facts{margin:0;display:grid;border-top:1px solid rgba(255,255,255,.25)}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.facts dt{color:var(--soft);font-size:15px}
+.facts dd{margin:0;font-weight:500}
+.facts a{text-decoration:none}
+.strip{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:4px;height:clamp(240px,30vw,420px);background:var(--green)}
+.strip img{width:100%;height:100%;object-fit:cover}
+
+/* specials */
+.sp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
+.sp article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--sage)}
+.sp figure{margin:0;position:relative;min-height:280px}
+.sp figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sp .t{padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.day{align-self:flex-start;background:var(--mus);color:var(--ink);font-weight:600;font-size:14px;padding:4px 10px;border-radius:3px}
+.sp h3{font-size:clamp(30px,3vw,40px)}
+.sp p{color:var(--mute)}
+
+/* menu */
+.mh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:28px}
+.mh p{font-size:18px;color:var(--mute)}
+.jump{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jump a{padding:14px 0;margin-right:26px;text-decoration:none;font-weight:500;font-size:15px;color:var(--green)}
+.jump a:hover{text-decoration:underline}
+.cat{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,56px);padding:44px 0;border-bottom:1px solid var(--line)}
+.cat:last-of-type{border-bottom:0}
+.cat .side{align-self:start;position:sticky;top:96px}
+.cat h3{font-size:34px}
+.cat .side p{color:var(--mute);font-size:15px;margin-top:8px}
+.dishes{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:22px}
+.dish .ph{aspect-ratio:var(--ar,4/3);overflow:hidden;background:var(--sage);margin-bottom:12px}
+.dish .ph img{width:100%;height:100%;object-fit:cover}
+.dish h4{font-size:22px;line-height:1.1;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.dish h4 span{font:600 12.5px/1 "Work Sans",sans-serif;background:var(--mus);padding:4px 7px;border-radius:3px;letter-spacing:0}
+.dish p{font-size:15px;color:var(--mute);margin-top:6px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:26px}
+.more div{padding:12px 0;border-top:1px solid var(--line)}
+.more b{font:700 19px/1.2 "Zilla Slab",serif}
+.more p{font-size:15px;color:var(--mute);margin-top:2px}
+.mnote{margin-top:30px;font-size:15px;color:var(--mute)}
+
+/* bar */
+.bar{background:var(--green);color:#fff}
+.bh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:36px}
+.bh p{font-size:18px;color:var(--soft)}
+.drinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.drinks .ph{aspect-ratio:4/5;overflow:hidden;margin-bottom:14px;background:var(--green2)}
+.drinks img{width:100%;height:100%;object-fit:cover}
+.drinks h3{font-size:24px}
+.drinks p{color:var(--soft);font-size:15px;margin-top:4px}
+
+/* reviews */
+.rv{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:start}
+.score{font:700 clamp(96px,11vw,148px)/.85 "Zilla Slab",serif;color:var(--green);letter-spacing:-.03em}
+.score+p{font-size:18px;margin-top:14px}
+.score+p b{font-weight:600}
+.rv .sub{color:var(--mute);margin-top:10px;font-size:15px}
+.themes{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.themes li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;padding:18px 0;border-bottom:1px solid #d3d9cf;align-items:baseline}
+.themes b{font:700 24px/1.1 "Zilla Slab",serif}
+.themes span{color:var(--mute)}
+
+/* gallery */
+.gh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.gh p{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grid button{display:block;width:100%;padding:0;border:0;background:var(--sage);aspect-ratio:3/2;overflow:hidden;cursor:zoom-in}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid button:hover img{transform:scale(1.04)}
+
+/* visit */
+.visit{background:var(--green);color:#fff}
+.vg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.vg .facts{margin:26px 0 30px}
+.vg .acts{display:flex;gap:12px;flex-wrap:wrap}
+.map{position:relative;min-height:440px;background:var(--green2)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+footer{background:var(--green2);color:var(--soft);padding:48px 0 32px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer .logo{color:#fff}
+footer h4{font:600 15px "Work Sans",sans-serif;color:#fff;margin:0 0 10px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .fine{margin-top:40px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#9fb3a7}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,18,13,.94);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:86vh}
+.callbar{display:none}
+
+@media(max-width:1000px){
+  .sp{grid-template-columns:1fr}
+  .drinks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .top nav{display:none}
+  .hero .wrap,.mh,.bh,.rv,.vg{grid-template-columns:1fr}
+  .cat{grid-template-columns:1fr;gap:20px}
+  .cat .side{position:static}
+  .dishes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .map{min-height:340px}
+}
+@media(max-width:600px){
+  .top .btn{display:none}
+  .strip{grid-template-columns:1fr 1fr;grid-template-rows:200px 130px;height:auto}
+  .strip img:first-child{grid-column:1/-1}
+  .sp article{grid-template-columns:1fr}
+  .sp figure{min-height:200px}
+  .dishes{grid-template-columns:1fr;gap:0}
+  .dish{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+  .dish .ph{aspect-ratio:1;margin:0}
+  .dish h4{font-size:20px}
+  .more{grid-template-columns:1fr}
+  .themes li{grid-template-columns:1fr;gap:4px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts div{grid-template-columns:7em minmax(0,1fr)}
+  footer .cols{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{height:56px;display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none}
+  .callbar a:first-child{background:var(--mus);color:var(--ink)}
+  .callbar a:last-child{background:var(--green2);color:#fff}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pv" style="background:#0f281e;color:#ddd;font-size:13px;line-height:1.5;text-align:center;padding:7px max(5vw,16px)">Website preview designed for Milton Lodge Bar and Grill by AA Web Design (<a style="color:#fff" href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the restaurant's official website.</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#">Milton Lodge</a>
+  <nav aria-label="Main"><a href="#specials">Specials</a><a href="#menu">Menu</a><a href="#bar">The bar</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="tel:+12539224277">(253) 922-4277</a>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Milton Lodge</h1>
+      <p class="lede">Bar and grill on Pacific Highway East. Big plates, cold beer and a room full of regulars.</p>
+      <div class="acts"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=7320+Pacific+Hwy+E,+Milton,+WA+98354" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Open today</dt><dd>Until 10 PM</dd></div>
+      <div><dt>Address</dt><dd>7320 Pacific Hwy E, Milton, WA 98354</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+12539224277">(253) 922-4277</a></dd></div>
+      <div><dt>Google rating</dt><dd>4.2 from 417 reviews</dd></div>
+    </dl>
+  </div>
+  <div class="strip">
+    <img src="https://images.unsplash.com/photo-1779372178480-28385582bf53?auto=format&fit=crop&w=1400&q=70" alt="Wooden bar with a guest seated at the counter">
+    <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=800&q=70" alt="Double cheeseburger">
+    <img src="https://images.unsplash.com/photo-1648135636478-bfb3ff451dd3?auto=format&fit=crop&w=800&q=70" alt="Beer taps behind the bar">
+  </div>
+</section>
+
+<section class="band" id="specials"><div class="wrap sp">
+  <article>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=900&q=70" alt="Beef tacos"></figure>
+    <div class="t"><span class="day">Every Tuesday</span><h3>Taco Tuesday</h3><p>Beef tacos, soft or crunchy, and the taco salad regulars come back for.</p></div>
+  </article>
+  <article>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1772372043852-4a33ae5c8987?auto=format&fit=crop&w=900&q=70" alt="Fish and chips"></figure>
+    <div class="t"><span class="day">Every Friday</span><h3>Fish and chips</h3><p>Golden battered fish with fries and tartar sauce. The Friday favourite.</p></div>
+  </article>
+</div></section>
+
+<section class="band" id="menu" style="padding-top:0"><div class="wrap">
+  <div class="mh">
+    <h2>The menu</h2>
+    <p>Hearty pub food in big portions, from wings and burgers to comfort plates and weekend breakfast.</p>
+  </div>
+  <nav class="jump" aria-label="Menu sections" id="jump"></nav>
+  <div id="cats"></div>
+  <p class="mnote">Ask your server or call (253) 922-4277 for prices and today's specials. Menu items on this preview are based on dishes guests mention most.</p>
+</div></section>
+
+<section class="band bar" id="bar"><div class="wrap">
+  <div class="bh"><h2>At the bar</h2><p>A long beer list, a full bar and a crowd that knows each other by name.</p></div>
+  <div class="drinks">
+    <div><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1620367574982-8eab75d3c17b?auto=format&fit=crop&w=700&q=70" alt="Draft beer"></div><h3>Beer on tap</h3><p>A wide selection of drafts and bottles.</p></div>
+    <div><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1708278420032-19495f20d844?auto=format&fit=crop&w=700&q=70" alt="Bloody Mary"></div><h3>Bloody Marys</h3><p>Fully garnished and a regulars' favourite.</p></div>
+    <div><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1651980909099-ddb028d72855?auto=format&fit=crop&w=700&q=70" alt="Bottles on the back bar"></div><h3>Cocktails and spirits</h3><p>A full bar, poured right.</p></div>
+    <div><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1675419092955-3dfff1351e01?auto=format&fit=crop&w=700&q=70" alt="Guests at a busy bar"></div><h3>Pull tabs</h3><p>Try your luck while you're here.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--sage)"><div class="wrap rv">
+  <div>
+    <div class="score">4.2</div>
+    <p><b>Google rating</b> from 417 reviews</p>
+    <p class="sub">What reviewers bring up most often.</p>
+  </div>
+  <ul class="themes">
+    <li><b>Big portions</b><span>Plates come out full. Nobody leaves hungry.</span></li>
+    <li><b>Beer selection</b><span>Plenty on tap, with something for everyone.</span></li>
+    <li><b>Taco Tuesday</b><span>A weekly tradition for the regulars.</span></li>
+    <li><b>Outdoor seating</b><span>Eat and drink outside when the weather is good.</span></li>
+    <li><b>Friendly crowd</b><span>Staff and regulars who make you feel at home.</span></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="gh"><h2>From the kitchen and the bar</h2><p>Select a photo to see it larger.</p></div>
+  <div class="grid" id="gal"></div>
+</div></section>
+
+<section class="band visit" id="visit"><div class="wrap vg">
+  <div>
+    <h2>Pull up a stool</h2>
+    <dl class="facts">
+      <div><dt>Address</dt><dd>7320 Pacific Hwy E<br>Milton, WA 98354</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+12539224277">(253) 922-4277</a></dd></div>
+      <div><dt>Hours</dt><dd>Open until 10 PM. Call for today's hours.</dd></div>
+      <div><dt>Specials</dt><dd>Taco Tuesday, Friday fish and chips</dd></div>
+    </dl>
+    <div class="acts"><a class="btn" href="tel:+12539224277">Call (253) 922-4277</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=7320+Pacific+Hwy+E,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map showing Milton Lodge" src="https://www.google.com/maps?q=Milton+Lodge+Bar+and+Grill,+7320+Pacific+Hwy+E,+Milton,+WA+98354&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#">Milton Lodge</a><p style="margin-top:12px;max-width:24em">Bar and grill on Pacific Highway East in Milton.</p></div>
+    <div><h4>Find us</h4><p>7320 Pacific Hwy E<br>Milton, WA 98354</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12539224277">(253) 922-4277</a></p></div>
+    <div><h4>Hours</h4><p>Open until 10 PM</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> Milton Lodge Bar and Grill. Please drink responsibly.</span><span>Website preview</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12539224277">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=7320+Pacific+Hwy+E,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a></nav>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""></div>
+<!-- Photos: Unsplash (free license). -->
+
+<script>
+{
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+  const MENU = [
+    {id:'starters', t:'Starters', d:'Made for sharing, or not.', dishes:[
+      ['Mango habanero wings','Crispy wings tossed in a sweet-hot mango habanero sauce.','1567620832903-9fc6debc209f'],
+      ['Nachos','A big pile of chips loaded with melted cheese and toppings.','1768252688649-13d169feadc0'],
+      ['Flatbread pizza','Thin, crispy flatbread with sauce, cheese and toppings.','1588315029754-2dd089d39a1a']],
+      more:[['Popcorn shrimp','Bite-size fried shrimp with mango habanero dipping sauce.'],['Basket of fries','Golden and crispy. Add them to anything.']]},
+    {id:'burgers', t:'Burgers and sandwiches', d:'Burgers come with fries.', dishes:[
+      ['Cowboy burger','A big, loaded burger with all the fixings.','1767065703793-7012f5fced19'],
+      ['Mushroom jalapeño burger','Sautéed mushrooms and jalapeños for a little kick.','1550547660-d9450f859349'],
+      ['Classic cheeseburger','Beef patty, melted cheese, lettuce, tomato and onion.','1757834787931-ddd70f3379a5']],
+      more:[['Tuna melt','Tuna salad and melted cheese on grilled bread.']]},
+    {id:'plates', t:'Comfort plates', d:'Home-style and generous.', dishes:[
+      ['Fish and chips','Golden battered fish, fries and tartar sauce.','1697748836791-9ddf7e616ece','Fridays'],
+      ['Meatloaf','Home-style meatloaf, sliced thick.','1705945021699-7374c3fd34cb'],
+      ['Country fried steak','Breaded and fried golden, with gravy.','1647724394693-2c93af726785'],
+      ['Seafood platter','A generous plate of fried seafood with fries.','1763633924194-d008fbcfeb6a']]},
+    {id:'tacos', t:'Tacos', d:'The Tuesday regulars.', dishes:[
+      ['Beef tacos','Seasoned beef in a crunchy shell, or soft if you like.','1648437595587-e6a8b0cdf1f9','Tuesdays'],
+      ['Taco salad','Seasoned beef, crisp lettuce, cheese and fresh toppings.','1543339308-43e59d6b73a6']]},
+    {id:'breakfast', t:'Breakfast', d:'Ask about breakfast hours.', dishes:[
+      ['Stuffed hash browns','Crispy hash browns stuffed with breakfast fillings.','1559394473-f5c8303a6d1f'],
+      ['Breakfast plate','Eggs, hash browns and toast.','1710533788728-800be38530a8'],
+      ['Bloody Mary','The local favourite to go with it.','1741241514686-b7108b66f8bb']]}
+  ];
+  document.getElementById('jump').innerHTML = MENU.map(c => `<a href="#${c.id}">${c.t}</a>`).join('');
+  document.getElementById('cats').innerHTML = MENU.map(c => `
+    <section class="cat" id="${c.id}">
+      <div class="side"><h3>${c.t}</h3><p>${c.d}</p></div>
+      <div>
+        <div class="dishes" style="--n:${c.dishes.length};--ar:${c.dishes.length < 3 ? "16/10" : "4/3"}">${c.dishes.map(d => `
+          <div class="dish"><div class="ph"><img loading="lazy" src="${U(d[2], 700)}" alt="${d[0]}"></div>
+          <div><h4>${d[0]}${d[3] ? `<span>${d[3]}</span>` : ''}</h4><p>${d[1]}</p></div></div>`).join('')}
+        </div>
+        ${c.more ? `<div class="more">${c.more.map(m => `<div><b>${m[0]}</b><p>${m[1]}</p></div>`).join('')}</div>` : ''}
+      </div>
+    </section>`).join('');
+
+  const GAL = [
+    ['1766500616162-4ca819ff24a3','Dining room under the skylight'],
+    ['1780037384670-63862da64775','Glazed wings'],
+    ['1573235323295-2213b186bc42','Neon bar sign'],
+    ['1570466199120-80bba1eabad7','Nachos'],
+    ['1763626343502-b0b1f26b43d4','Beer taps'],
+    ['1632935254449-e777adc9addf','Flatbread pizza']
+  ];
+  document.getElementById('gal').innerHTML = GAL.map(g => `<button type="button"><img loading="lazy" src="${U(g[0], 800)}" alt="${g[1]}"></button>`).join('');
+
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const lb = document.getElementById('lb'), big = lb.querySelector('img');
+  document.querySelectorAll('#gal button').forEach(b => b.addEventListener('click', () => {
+    const i = b.querySelector('img'); big.src = i.src.replace(/w=\d+/, 'w=1600'); big.alt = i.alt; lb.classList.add('on');
+  }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+}
+</script>
+</body>
+</html>
