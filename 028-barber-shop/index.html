@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>028 Barber Shop · Federal Way, WA</title>
+<meta name="description" content="028 Barber Shop at 1414 S 324th St #B108, Federal Way, WA. Fades, haircuts, kids’ cuts and beard trims. Walk-ins welcome. Call (206) 429-2482.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a sharp, busy neighbourhood shop that makes the wait part of the visit
+   IDEA   the shop's number, 028, used like a jersey number across the page
+   PICTURE a tight clipper shot beside an oversized outlined 028; the waiting room shown as perks
+   COLOUR near-black #0f1012, bone #f2efe8, signal lime #c6f432 used only to act and to mark numbers
+   TYPE   Unbounded 800 (display, numbers) + Instrument Sans (text)
+   LAYOUT laptop: 028 and name left, photo right; menu as a two-column list; numbers grid for reviews
+          phone: one column, big 028 shrinks, call bar pinned to the bottom */
+:root{color-scheme:light;--k:#0f1012;--k2:#181a1d;--bone:#f2efe8;--ink:#141517;--mute:#6a6c70;--lime:#c6f432;--lime2:#b2dd22;--line:#dedad1;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bone);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.02;text-wrap:balance}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(30px,3.8vw,48px)}
+h3{font-weight:700;font-size:20px}
+p{margin:0}
+.wrap{max-width:1220px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(64px,8vw,108px) 0}
+.dark{background:var(--k);color:var(--bone)}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;height:52px;padding:0 26px;font:700 16px "Instrument Sans",sans-serif;text-decoration:none;background:var(--lime);color:var(--k);border:2px solid var(--lime);border-radius:999px;transition:background .15s,border-color .15s}
+.btn:hover{background:var(--lime2);border-color:var(--lime2)}
+.btn.line{background:transparent;color:var(--bone);border-color:rgba(242,239,232,.4)}
+.btn.line:hover{background:var(--bone);color:var(--k);border-color:var(--bone)}
+.btn.dk{background:var(--k);color:var(--bone);border-color:var(--k)}
+.btn.dk:hover{background:#2a2c30;border-color:#2a2c30}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.pv{background:#000;color:#bdbbb5;font-size:13px;text-align:center;padding:7px var(--gut)}
+.pv a{color:#fff}
+
+.top{position:sticky;top:0;z-index:20;background:var(--k);color:var(--bone);border-bottom:1px solid #26282c}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;white-space:nowrap}
+.logo b{font:800 22px Unbounded,sans-serif;letter-spacing:-.03em;color:var(--lime)}
+.logo span{font-weight:600;font-size:15px}
+.top nav{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;color:#c9c7c1}
+.top nav a:hover{color:#fff}
+.top .btn{height:42px;padding:0 20px;font-size:15px}
+
+.hero{padding:clamp(40px,5vw,72px) 0 clamp(56px,7vw,96px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center}
+.num{font:800 clamp(120px,19vw,250px)/.82 Unbounded,sans-serif;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--lime);margin-left:-.04em}
+.hero h1{font-size:clamp(34px,4.4vw,58px);color:#fff;margin-top:22px}
+.lede{font-size:clamp(17px,1.5vw,20px);color:#c9c7c1;max-width:30em;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.badge{position:absolute;left:-28px;bottom:28px;background:var(--lime);color:var(--k);border-radius:16px;padding:16px 20px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.badge b{display:block;font:800 34px/1 Unbounded,sans-serif;letter-spacing:-.03em}
+.badge span{font-size:14px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid #2a2c30;font-size:15px;color:#a9a7a1}
+.row b{color:#fff;font-weight:700}
+
+.cuts .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,90px)}
+.cuts .side p{color:var(--mute);margin-top:16px;max-width:28em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.duo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.duo img:last-child{margin-top:40px}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list h3{font-size:20px}
+.list p{grid-column:1;color:var(--mute);font-size:15px}
+.list b{grid-row:1 / span 2;grid-column:2;font:800 24px Unbounded,sans-serif;letter-spacing:-.03em;align-self:center}
+.flag{display:inline-block;margin-top:16px;font-size:13px;color:var(--mute);border:1px dashed #b9b5ab;border-radius:999px;padding:4px 12px}
+
+.wait{background:var(--lime);color:var(--k)}
+.wait .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.wait img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:20px}
+.wait p.l{margin-top:16px;max-width:30em;font-size:18px}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:30px;border-top:2px solid var(--k)}
+.perks div{padding:18px 18px 18px 0;border-bottom:1px solid rgba(15,16,18,.25)}
+.perks div:nth-child(odd){border-right:1px solid rgba(15,16,18,.25)}
+.perks div:nth-child(even){padding-left:18px}
+.perks p{font-size:15px;margin-top:2px}
+
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#2a2c30;border:1px solid #2a2c30;border-radius:18px;overflow:hidden;margin-top:40px}
+.nums div{background:var(--k);padding:26px 22px}
+.nums b{display:block;font:800 clamp(40px,4.6vw,60px)/1 Unbounded,sans-serif;letter-spacing:-.04em;color:var(--lime)}
+.nums span{display:block;margin-top:10px;color:#d6d4ce;font-weight:600}
+.nums .lead{grid-column:span 2;background:var(--k2)}
+.nums .lead b{color:#fff}
+.src{font-size:13px;color:#8e8c87;margin-top:16px}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.gal button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.04)}
+
+.visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,72px)}
+.visit .tel{display:inline-block;font:800 clamp(24px,2.8vw,34px) Unbounded,sans-serif;letter-spacing:-.03em;text-decoration:none;margin:20px 0 6px}
+.visit address{font-style:normal;color:var(--mute)}
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right}
+tr.today td{font-weight:700}
+tr.today td:first-child::before{content:"Today";display:inline-block;font-size:11px;font-weight:700;background:var(--lime);color:var(--k);border-radius:999px;padding:1px 8px;margin-right:10px;vertical-align:2px}
+.map{border-radius:20px;overflow:hidden;min-height:420px;background:#e5e1d8}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+footer{background:var(--k);color:#a9a7a1;padding:48px 0 32px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h4{margin:0 0 10px;color:#fff;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .fine{margin-top:36px;padding-top:18px;border-top:1px solid #26282c;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+
+.lb{position:fixed;inset:0;background:rgba(8,8,10,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:88vh;width:auto;border-radius:12px}
+.callbar{display:none}
+
+@media(max-width:1000px){
+  .nums{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  body{font-size:16px}
+  .top nav{display:none}
+  .top .btn{margin-left:auto}
+  .hero .wrap,.cuts .wrap,.wait .wrap,.visit .wrap{grid-template-columns:1fr}
+  .num{-webkit-text-stroke-width:1.5px}
+  .pic img{aspect-ratio:1}
+  .badge{left:14px;bottom:14px;padding:12px 16px}
+  .badge b{font-size:26px}
+  .duo img:last-child{margin-top:24px}
+  .perks{grid-template-columns:1fr}
+  .perks div:nth-child(odd){border-right:0}
+  .perks div:nth-child(even){padding-left:0}
+  .nums .lead{grid-column:span 2}
+  .gal{grid-template-columns:1fr 1fr}
+  .map,.map iframe{min-height:320px}
+  footer .cols{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{height:56px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+  .callbar a:first-child{background:var(--lime);color:var(--k)}
+  .callbar a:last-child{background:var(--k);color:var(--bone)}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview designed for 028 Barber Shop by AA Web Design (<a href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the shop's official website.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><b>028</b><span>Barber Shop</span></a>
+  <nav aria-label="Main"><a href="#cuts">Cuts</a><a href="#wait">The wait</a><a href="#photos">Photos</a><a href="#visit">Hours</a></nav>
+  <a class="btn" href="tel:+12064292482">Call</a>
+</div></header>
+
+<section class="hero dark"><div class="wrap">
+  <div>
+    <div class="num" aria-hidden="true">028</div>
+    <h1>028 Barber Shop</h1>
+    <p class="lede">Fades, lineups and clean cuts for men and boys on South 324th Street in Federal Way. Walk in, grab a free drink and play some air hockey while you wait.</p>
+    <div class="acts"><a class="btn" href="tel:+12064292482">Call (206) 429-2482</a><a class="btn line" href="#cuts">See the cuts</a></div>
+    <div class="row"><span><b id="todayH">Open today</b> <span id="today">10 AM – 7 PM</span></span><span><b>Walk-ins</b> welcome</span><span><b>Seven days</b> a week</span></div>
+  </div>
+  <div class="pic">
+    <img src="https://images.unsplash.com/photo-1705976062088-5433328c2dcd?auto=format&fit=crop&w=1000&q=70" alt="A barber fading the side of a client’s head with clippers">
+    <div class="badge"><b>4.5</b><span>from 182 Google reviews</span></div>
+  </div>
+</div></section>
+
+<section class="band cuts" id="cuts"><div class="wrap">
+  <div class="side">
+    <h2>The cuts</h2>
+    <p>Fades, tapers, scissor cuts and sharp lineups. Not sure what to ask for? Bring a photo and talk it through with your barber.</p>
+    <span class="flag">Sample prices for this preview</span>
+    <div class="duo">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70" alt="A barber lining up a client’s hairline with a straight razor">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1648221122323-572c13a31663?auto=format&fit=crop&w=700&q=70" alt="Close-up of clippers blending a fade">
+    </div>
+  </div>
+  <ul class="list" id="menu"></ul>
+</div></section>
+
+<section class="band wait" id="wait"><div class="wrap">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1738411186017-bbd1bf636c8b?auto=format&fit=crop&w=1100&q=70" alt="A man lining up a shot at a pool table">
+  <div>
+    <h2>Busy afternoon? The wait is the good part.</h2>
+    <p class="l">Reviewers say staff tell you the wait up front, then hand you a drink and a game.</p>
+    <div class="perks">
+      <div><h3>Free drinks</h3><p>Mentioned in 16 reviews</p></div>
+      <div><h3>Air hockey</h3><p>Mentioned in 5 reviews</p></div>
+      <div><h3>Pool table</h3><p>“Helped the time pass quickly”</p></div>
+      <div><h3>Bring your son</h3><p>Reviewers got cut side by side</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2>By the numbers</h2>
+  <div class="nums" id="nums"></div>
+  <p class="src">From the topics Google lists across 182 reviews of 028 Barber Shop.</p>
+</div></section>
+
+<section class="band" id="photos"><div class="wrap">
+  <h2>From the chair</h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band visit" id="visit" style="padding-top:0"><div class="wrap">
+  <div>
+    <h2>Walk in or call ahead</h2>
+    <a class="tel" href="tel:+12064292482">(206) 429-2482</a>
+    <address>1414 S 324th St, #B108<br>Federal Way, WA 98003</address>
+    <table id="hours" aria-label="Opening hours"></table>
+    <div class="acts"><a class="btn dk" href="tel:+12064292482">Call the shop</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=1414+S+324th+St+B108,+Federal+Way,+WA+98003" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map showing 028 Barber Shop" src="https://www.google.com/maps?q=028+Barber+Shop,+1414+S+324th+St,+Federal+Way,+WA+98003&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#"><b>028</b><span style="color:#fff">Barber Shop</span></a><p style="margin-top:12px;max-width:24em">Barber shop on South 324th Street in Federal Way, Washington. Walk-ins welcome.</p></div>
+    <div><h4>Visit</h4><p>1414 S 324th St, #B108<br>Federal Way, WA 98003</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12064292482">(206) 429-2482</a></p></div>
+    <div><h4>Hours</h4><p>Mon–Sat 10 AM–7 PM<br>Sun 10 AM–5 PM</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> 028 Barber Shop</span><span>Preview by AA Web Design</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12064292482">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=1414+S+324th+St+B108,+Federal+Way,+WA+98003" target="_blank" rel="noopener">Directions</a></nav>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""></div>
+<!-- Photos: Unsplash (free license). -->
+
+<script>
+{
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+  const M = [
+    ['Haircut', 'Clipper or scissor cut with a lineup.', '$30'],
+    ['Skin fade', 'Taper or fade down to the skin, blended clean.', '$35'],
+    ['Kids’ cut', 'Boys 12 and under.', '$25'],
+    ['Haircut and beard', 'Cut plus a beard shape and lineup.', '$45'],
+    ['Beard trim', 'Shape, line and trim.', '$15'],
+    ['Lineup', 'Edge-up between cuts.', '$15'],
+    ['Seniors', 'Ask at the chair about the senior price.', 'Ask']
+  ];
+  document.getElementById('menu').innerHTML = M.map(m => `<li><h3>${m[0]}</h3><p>${m[1]}</p><b>${m[2]}</b></li>`).join('');
+
+  const N = [['4.5', 'Google rating from 182 reviews', 'lead'], ['16', 'reviews mention the free drinks'], ['12', 'talk about the wait time'], ['6', 'mention fades'], ['6', 'call out haircut quality'], ['5', 'mention air hockey'], ['4', 'say it’s walk-in friendly']];
+  document.getElementById('nums').innerHTML = N.map(n => `<div class="${n[2] || ''}"><b>${n[0]}</b><span>${n[1]}</span></div>`).join('');
+
+  const G = [['1635273051937-a0ddef9573b6', 'Barber finishing a client’s cut'], ['1672642150228-3fcd5826ec26', 'Clippers working along the hairline'], ['1493256338651-d82f7acb2b38', 'Detail with a white hair clipper'], ['1635273051839-003bf06a8751', 'Close-up of a fade being blended'], ['1647140655214-e4a2d914971f', 'Scissor work on top'], ['1759134198561-e2041049419c', 'Barbers at work in a busy shop'], ['1792792899240-208d73a64449', 'A row of clippers and trimmers'], ['1781455793310-8427c96454c7', 'Barber chairs and mirrors']];
+  document.getElementById('gal').innerHTML = G.map(g => `<button type="button"><img loading="lazy" src="${U(g[0], 700)}" alt="${g[1]}"></button>`).join('');
+
+  const H = [[1, 'Monday', '10 AM – 7 PM'], [2, 'Tuesday', '10 AM – 7 PM'], [3, 'Wednesday', '10 AM – 7 PM'], [4, 'Thursday', '10 AM – 7 PM'], [5, 'Friday', '10 AM – 7 PM'], [6, 'Saturday', '10 AM – 7 PM'], [0, 'Sunday', '10 AM – 5 PM']];
+  const d = new Date().getDay();
+  document.getElementById('hours').innerHTML = H.map(h => `<tr class="${h[0] === d ? 'today' : ''}"><td>${h[1]}</td><td>${h[2]}</td></tr>`).join('');
+  document.getElementById('today').textContent = H.find(h => h[0] === d)[2];
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  const lb = document.getElementById('lb'), big = lb.querySelector('img');
+  document.querySelectorAll('#gal button').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'); big.src = i.src.replace(/w=\d+/, 'w=1600'); big.alt = i.alt; lb.classList.add('on'); }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+}
+</script>
+</body>
+</html>

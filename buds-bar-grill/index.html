@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Buds Bar and Grill · Milton, WA</title>
+<meta name="description" content="Buds Bar and Grill at 2702 Milton Way, Milton, WA. Burgers, wings, pool tables, pinball and a beer garden. Call (253) 952-7665.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  Milton's neighbourhood dive: easygoing, a little loud, proud of it
+   IDEA   the chalkboard behind the bar, where regulars keep score in tally marks
+   PICTURE a warm, dim bar photo framed in neon red; food on cream like a menu card
+   COLOUR smoke #17120e in big bands, cream #f4ecdc, neon red #ef4a2f to act, cue-chalk blue #5aa3e6 for small marks
+   TYPE   Bungee (sign lettering, display only) + Karla (text)
+   LAYOUT laptop: name and today's facts left, photo right; food in an uneven grid; games and tallies on smoke
+          phone: one column, photo under the name, call bar pinned to the bottom */
+:root{color-scheme:light;--smoke:#17120e;--smoke2:#211a15;--cream:#f4ecdc;--paper:#fbf7ef;--ink:#1d1712;--mute:#6f6458;--red:#ef4a2f;--red2:#d43a20;--chalk:#5aa3e6;--line:#e3d8c4;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.04;text-wrap:balance}
+h1,h2{font-family:Bungee,Karla,sans-serif;font-weight:400;letter-spacing:.01em}
+h2{font-size:clamp(32px,4.2vw,52px)}
+h3{font-weight:800;font-size:21px;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1220px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(64px,8vw,108px) 0}
+.dark{background:var(--smoke);color:var(--cream)}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;height:52px;padding:0 24px;font:800 16px Karla,sans-serif;text-decoration:none;background:var(--red);color:#fff;border:2px solid var(--red);border-radius:4px;transition:background .15s,border-color .15s}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.line{background:transparent;color:var(--cream);border-color:rgba(244,236,220,.45)}
+.btn.line:hover{background:var(--cream);color:var(--smoke);border-color:var(--cream)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}
+.pv{background:#000;color:#cfc4b3;font-size:13px;text-align:center;padding:7px var(--gut)}
+.pv a{color:#fff}
+
+.top{position:sticky;top:0;z-index:20;background:var(--smoke);color:var(--cream);border-bottom:1px solid #2d241d}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;white-space:nowrap}
+.logo b{font:400 26px Bungee,sans-serif;color:var(--red)}
+.logo span{font-weight:700;font-size:15px;color:var(--cream)}
+.top nav{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
+.top nav a{text-decoration:none;color:#d8cdbb}
+.top nav a:hover{color:#fff}
+.top .btn{height:42px;padding:0 18px;font-size:15px}
+
+.hero{padding:clamp(48px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,92px);line-height:.98;color:#fff}
+.hero h1 em{font-style:normal;color:var(--red)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:#d9cfbf;max-width:31em;margin-top:22px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:40px 0 0;border-top:1px solid #3a2f26}
+.facts div{padding:16px 18px 0 0}
+.facts div+div{padding-left:18px;border-left:1px solid #3a2f26}
+.facts dd{white-space:nowrap}
+.facts dt{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#a99b86}
+.facts dd{margin:4px 0 0;font-weight:800;font-size:19px;color:#fff}
+.shot{position:relative;padding:0 14px 14px 0}
+.shot::before{content:"";position:absolute;inset:14px 0 0 14px;border:3px solid var(--red);border-radius:6px}
+.shot img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+
+.strip{background:var(--red);color:#fff;overflow:hidden}
+.strip ul{list-style:none;margin:0;padding:16px var(--gut);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font:400 clamp(15px,1.6vw,19px) Bungee,sans-serif}
+.strip li{display:flex;align-items:center;gap:22px}
+.strip li+li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--smoke)}
+
+.food .head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:40px}
+.food .head p{color:var(--mute);max-width:32em;justify-self:end}
+.menu{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.dish{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.dish img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dish.big{grid-row:span 2}
+.dish.big img{aspect-ratio:auto;flex:1;min-height:320px}
+.dish .tx{padding:16px 18px 18px}
+.dish p{color:var(--mute);font-size:16px;margin-top:4px}
+.tag{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--red2);letter-spacing:.02em}
+.note{margin-top:22px;font-size:14px;color:var(--mute)}
+
+.games .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:40px}
+.tile{position:relative;border-radius:8px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,7,5,.88))}
+.tile .tx{position:relative;z-index:1;padding:20px}
+.tile h3{color:#fff;font-size:24px}
+.tile p{color:#d6ccbc;font-size:16px;margin-top:4px}
+.more{display:grid;gap:0;border-top:1px solid #3a2f26;align-content:start}
+.more div{padding:20px 0;border-bottom:1px solid #3a2f26}
+.more h3{color:#fff}
+.more p{color:#c9bead;font-size:16px;margin-top:4px}
+.more b{color:var(--chalk);font-weight:800}
+
+.tally .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,90px);align-items:start}
+.score{font:400 clamp(80px,10vw,132px)/1 Bungee,sans-serif;color:var(--red);margin-top:28px}
+.score small{display:block;font:700 16px Karla,sans-serif;color:var(--mute);margin-top:10px}
+.board{background:#242b27;color:#eef0ea;border-radius:8px;padding:clamp(22px,3vw,36px);border:10px solid #6b4a2f;box-shadow:inset 0 0 40px rgba(0,0,0,.35)}
+.board h3{font-family:Bungee,sans-serif;font-weight:400;font-size:18px;color:#cfe2f5;margin-bottom:14px}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(238,240,234,.2)}
+.board li:last-child{border-bottom:0}
+.board li span{font-weight:700}
+.board svg{height:26px;width:auto}
+.board .src{font-size:13px;color:#a9b3ab;margin-top:14px}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.gal button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.04)}
+
+.visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,72px)}
+.visit .tel{display:inline-block;font:400 clamp(26px,3vw,36px) Bungee,sans-serif;color:#fff;text-decoration:none;margin:22px 0 6px}
+.visit address{font-style:normal;color:#d9cfbf}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}
+td{padding:11px 0;border-bottom:1px solid #3a2f26;color:#d9cfbf}
+td+td{text-align:right}
+tr.today td{color:#fff;font-weight:800}
+tr.today td:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:middle}
+.map{border-radius:8px;overflow:hidden;min-height:420px;background:#2a221c}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:grayscale(.3)}
+
+footer{background:#0d0a08;color:#a99b86;padding:48px 0 32px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h4{margin:0 0 10px;color:#fff;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .fine{margin-top:36px;padding-top:18px;border-top:1px solid #2a221c;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+
+.lb{position:fixed;inset:0;background:rgba(10,7,5,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:88vh;width:auto;border-radius:6px}
+.callbar{display:none}
+
+@media(max-width:1000px){
+  .menu{grid-template-columns:1fr 1fr}
+  .dish.big{grid-column:span 2;grid-row:auto}
+  .dish.big img{min-height:0;aspect-ratio:16/9}
+  .games .grid{grid-template-columns:1fr 1fr}
+  .more{grid-column:span 2}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  body{font-size:16px}
+  .top nav{display:none}
+  .top .btn{margin-left:auto}
+  .hero .wrap,.tally .wrap,.visit .wrap,.food .head{grid-template-columns:1fr}
+  .food .head p{justify-self:start}
+  .facts{grid-template-columns:1fr;border-top:0}
+  .facts div,.facts div+div{padding:12px 0;margin:0;border-left:0;border-top:1px solid #3a2f26}
+  .shot img{aspect-ratio:4/3}
+  .menu{grid-template-columns:1fr}
+  .dish.big{grid-column:auto}
+  .games .grid{grid-template-columns:1fr}
+  .more{grid-column:auto}
+  .tile{min-height:280px}
+  .gal{grid-template-columns:1fr 1fr}
+  .map,.map iframe{min-height:320px}
+  footer .cols{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{height:56px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none}
+  .callbar a:first-child{background:var(--red);color:#fff}
+  .callbar a:last-child{background:var(--smoke);color:var(--cream)}
+  footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview designed for Buds Bar and Grill by AA Web Design (<a href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the bar's official website.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><b>BUDS</b><span>Bar and Grill</span></a>
+  <nav aria-label="Main"><a href="#food">Food</a><a href="#games">Games</a><a href="#visit">Hours</a></nav>
+  <a class="btn" href="tel:+12539527665">Call</a>
+</div></header>
+
+<section class="hero dark"><div class="wrap">
+  <div>
+    <h1>Buds Bar <em>&amp;</em> Grill</h1>
+    <p class="lede">Milton’s neighbourhood dive on Milton Way. Cold beer, burgers and wings, pool tables, pinball and a beer garden for the sunny days.</p>
+    <div class="acts"><a class="btn" href="tel:+12539527665">Call (253) 952-7665</a><a class="btn line" href="#food">See the food</a></div>
+    <dl class="facts">
+      <div><dt id="todayH">Open today</dt><dd id="today">9 AM – 11 PM</dd></div>
+      <div><dt>Google rating</dt><dd>4.0 from 359</dd></div>
+      <div><dt>Find us</dt><dd>2702 Milton Way</dd></div>
+    </dl>
+  </div>
+  <div class="shot"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1100&q=70" alt="A warm, wood-panelled bar with stools along the counter"></div>
+</div></section>
+
+<div class="strip"><ul><li>Pool</li><li>Pinball</li><li>Pull tabs</li><li>Beer garden</li><li>Game day</li></ul></div>
+
+<section class="band food" id="food"><div class="wrap">
+  <div class="head">
+    <h2>What people order</h2>
+    <p>The plates regulars keep writing about in their Google reviews. Ask your server for the full menu and today’s specials.</p>
+  </div>
+  <div class="menu" id="menu"></div>
+  <p class="note">This preview shows dishes named in public reviews. The full menu and prices would go here.</p>
+</div></section>
+
+<section class="band dark games" id="games"><div class="wrap">
+  <h2>Something to do between rounds</h2>
+  <div class="grid">
+    <div class="tile"><img loading="lazy" src="https://images.unsplash.com/photo-1647304418887-7d46dd49167d?auto=format&fit=crop&w=900&q=70" alt="A pool table under low hanging lights"><div class="tx"><h3>Pool tables</h3><p>Mentioned in 7 reviews. Grab a cue and a pitcher.</p></div></div>
+    <div class="tile"><img loading="lazy" src="https://images.unsplash.com/photo-1567304529193-acc92518efcd?auto=format&fit=crop&w=900&q=70" alt="Close-up of a lit pinball machine"><div class="tx"><h3>Pinball</h3><p>Mentioned in 3 reviews. Bring quarters.</p></div></div>
+    <div class="more">
+      <div><h3>Beer garden</h3><p>Outdoor seating for warm Milton evenings. <b>5 reviews</b> bring it up.</p></div>
+      <div><h3>Pull tabs</h3><p>Behind the bar, for the lucky ones.</p></div>
+      <div><h3>Game day</h3><p>Seahawks on the screens, wings on the table.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band tally"><div class="wrap">
+  <div>
+    <h2>The regulars keep score</h2>
+    <p style="color:var(--mute);margin-top:16px;max-width:26em">What 359 Google reviewers talk about most, tallied like the board behind the bar.</p>
+    <div class="score">4.0<small>average from 359 Google reviews</small></div>
+  </div>
+  <div class="board">
+    <h3>Most mentioned</h3>
+    <ul id="tally"></ul>
+    <p class="src">Counts from the topics Google lists for Buds Bar and Grill.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Inside Buds</h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band dark visit" id="visit"><div class="wrap">
+  <div>
+    <h2>Pull up a stool</h2>
+    <a class="tel" href="tel:+12539527665">(253) 952-7665</a>
+    <address>2702 Milton Way<br>Milton, WA 98354</address>
+    <table id="hours" aria-label="Opening hours"></table>
+    <div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=2702+Milton+Way,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a><a class="btn line" href="tel:+12539527665">Call the bar</a></div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map showing Buds Bar and Grill" src="https://www.google.com/maps?q=Buds+Bar+and+Grill,+2702+Milton+Way,+Milton,+WA+98354&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#"><b>BUDS</b><span>Bar and Grill</span></a><p style="margin-top:12px;max-width:24em">Neighbourhood bar and grill on Milton Way, Milton, Washington.</p></div>
+    <div><h4>Visit</h4><p>2702 Milton Way<br>Milton, WA 98354</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12539527665">(253) 952-7665</a></p></div>
+    <div><h4>Hours</h4><p>Tue–Sat 9 AM–11 PM<br>Sun–Mon 9 AM–9 PM</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> Buds Bar and Grill</span><span>Preview by AA Web Design</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12539527665">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=2702+Milton+Way,+Milton,+WA+98354" target="_blank" rel="noopener">Directions</a></nav>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""></div>
+<!-- Photos: Unsplash (free license). -->
+
+<script>
+{
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+  const M = [
+    ['1780037384670-63862da64775', 'Chicken wings', 'Tossed in sauce, served with celery and ranch.', 'Mentioned in 5 reviews', 'big'],
+    ['1550317138-10000687a72b', 'Bacon cheeseburger', 'A regular’s order, cooked the way you ask.', 'Mentioned in 2 reviews'],
+    ['1703077710733-72c46d2fcff3', 'Spicy tots', 'Crispy, seasoned, made for sharing.', 'Mentioned in 2 reviews'],
+    ['1778449736460-9a8f2117571a', 'Philly cheesesteak', 'Shaved beef and melted cheese with crispy fries.', 'A reviewer favourite'],
+    ['1631572844996-17ad95563270', 'Cobb salad', 'A big one, made fresh, chicken included.', 'A reviewer favourite']
+  ];
+  document.getElementById('menu').innerHTML = M.map(m => `<article class="dish ${m[4] || ''}"><img loading="lazy" src="${U(m[0], m[4] ? 1000 : 700)}" alt="${m[1]}"><div class="tx"><h3>${m[1]}</h3><p>${m[2]}</p><span class="tag">${m[3]}</span></div></article>`).join('');
+
+  const tallySvg = n => {
+    let s = '', x = 0;
+    for (let g = 0; g < Math.ceil(n / 5); g++) {
+      const k = Math.min(5, n - g * 5);
+      for (let i = 0; i < Math.min(k, 4); i++) s += `<line x1="${x + i * 7 + 2}" y1="3" x2="${x + i * 7 + 2}" y2="23"/>`;
+      if (k === 5) s += `<line x1="${x - 2}" y1="20" x2="${x + 26}" y2="6"/>`;
+      x += 38;
+    }
+    return `<svg viewBox="0 0 ${x} 26" aria-hidden="true" stroke="#eef0ea" stroke-width="2.4" stroke-linecap="round">${s}</svg>`;
+  };
+  const T = [['Dive bar', 11], ['Pool tables', 7], ['Chicken wings', 5], ['Friendly crowd', 3], ['Pinball', 3], ['Outdoor seating', 3], ['Spicy tots', 2], ['Bacon cheeseburger', 2], ['Beer garden', 2], ['Pull tabs', 2]];
+  document.getElementById('tally').innerHTML = T.map(t => `<li><span>${t[0]}</span><span title="${t[1]} reviews" aria-label="${t[1]} reviews">${tallySvg(t[1])}</span></li>`).join('');
+
+  const G = [['1534232470104-d4188dec5137', 'Bottles lined up behind a vintage bar'], ['1599685315659-bc876da49fe5', 'Billiard balls racked on green felt'], ['1761012321877-ed521cee35f8', 'Two friends playing pool'], ['1563277267-0e9f2dabb9ba', 'Bright lights of a pinball playfield']];
+  document.getElementById('gal').innerHTML = G.map(g => `<button type="button"><img loading="lazy" src="${U(g[0], 700)}" alt="${g[1]}"></button>`).join('');
+
+  const H = [[1, 'Monday', '9 AM – 9 PM'], [2, 'Tuesday', '9 AM – 11 PM'], [3, 'Wednesday', '9 AM – 11 PM'], [4, 'Thursday', '9 AM – 11 PM'], [5, 'Friday', '9 AM – 11 PM'], [6, 'Saturday', '9 AM – 11 PM'], [0, 'Sunday', '9 AM – 9 PM']];
+  const d = new Date().getDay();
+  document.getElementById('hours').innerHTML = H.map(h => `<tr class="${h[0] === d ? 'today' : ''}"><td>${h[1]}</td><td>${h[2]}</td></tr>`).join('');
+  document.getElementById('today').textContent = H.find(h => h[0] === d)[2];
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  const lb = document.getElementById('lb'), big = lb.querySelector('img');
+  document.querySelectorAll('#gal button').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'); big.src = i.src.replace(/w=\d+/, 'w=1600'); big.alt = i.alt; lb.classList.add('on'); }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+}
+</script>
+</body>
+</html>
