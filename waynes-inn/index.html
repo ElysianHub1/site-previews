@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wayne’s Inn Bar &amp; Grill · Puyallup, WA</title>
+<meta name="description" content="Wayne’s Inn Bar &amp; Grill at 1902 E Main Ave, Puyallup, WA 98372. Hours, menu and directions. Call (253) 848-3466.">
+<meta name="theme-color" content="#0d0b11">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a neighbourhood place regulars are proud of
+   IDEA   live hours, the week ahead and the food people write about
+   COLOUR #0d0b11 bands, #f3f1ee paper, #ff3d6e to act
+   TYPE   'Anton' display + 'DM Sans' text
+   LAYOUT laptop: poster hero, tabbed menu, planner and party form side by side; phone: one column, call bar pinned */
+:root{color-scheme:light;--paper:#f3f1ee;--paper2:#e9e6e1;--ink:#121016;--mute:#625e68;--line:#dcd8d2;--dark:#0d0b11;--dark2:#17141d;--on:#f3f1ee;--muteD:#a8a2b0;--lineD:#2b2733;--acc:#ff3d6e;--accInk:#ffffff;--accT:#d01f50;--accD:#4fe3ff;--fd:'Anton',Impact,sans-serif;--ft:'DM Sans',system-ui,sans-serif;--r:0px;--gut:max(5vw,18px);--ok:#3fbf6f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--ft);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--fd);font-weight:400;text-transform:uppercase;letter-spacing:0.01em;line-height:0.95;text-wrap:balance}
+h2{font-size:clamp(37px,4.75vw,63px)}
+h3{font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-.01em}
+.wrap{max-width:1220px;margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(68px,8.5vw,120px) 0}
+.dark{background:var(--dark);color:var(--on)}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accT)}
+.dark .eyebrow{color:var(--accD)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px 64px;align-items:end;margin-bottom:clamp(36px,4.5vw,56px)}
+.head h2{margin-top:14px}
+.head p{color:var(--mute);font-size:18px;max-width:34em}
+.dark .head p{color:var(--muteD)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;background:var(--acc);color:var(--accInk);border:2px solid var(--acc);border-radius:var(--r);cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.dark .btn.line,.hero .btn.line{border-color:rgba(255,255,255,.5);color:#fff}
+.btn.line:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dark .btn.line:hover,.hero .btn.line:hover{background:#fff;color:var(--dark);border-color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.pv{background:#000;color:#cfc8bc;font-size:13px;text-align:center;padding:8px var(--gut);line-height:1.45}
+.pv a{color:#fff}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(10px);color:var(--on);border-bottom:1px solid var(--lineD)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:70px}
+.logo{display:flex;flex-direction:column;justify-content:center;text-decoration:none;line-height:1;white-space:nowrap}
+.logo b{font-family:var(--fd);font-weight:400;text-transform:uppercase;font-size:25px;letter-spacing:0.01em}
+.logo span{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accD);margin-top:5px}
+.top nav{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;color:var(--muteD);padding:6px 0}
+.top nav a:hover{color:#fff}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;white-space:nowrap;padding:7px 12px;border:1px solid var(--lineD);border-radius:99px;color:var(--on)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#e0584a;box-shadow:0 0 0 0 rgba(224,88,74,.6)}
+.pill.open i{background:var(--ok);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(63,191,111,.55)}70%{box-shadow:0 0 0 9px rgba(63,191,111,0)}100%{box-shadow:0 0 0 0 rgba(63,191,111,0)}}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:var(--dark);color:#fff;overflow:hidden}
+.hero h1{font-size:clamp(52px,7.78vw,112px);color:#fff}
+.hero h1 em{font-style:normal;color:var(--accD)}
+.lede{font-size:clamp(18px,1.55vw,21px);color:color-mix(in srgb,#fff 80%,var(--dark));max-width:31em;margin-top:22px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:44px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
+.facts>div{padding:16px 18px 0 0}
+.facts>div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+.facts dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accD)}
+.facts dd{margin:6px 0 0;font-weight:600;font-size:16px;line-height:1.35}
+.facts .stars{color:var(--accD)}
+.h-split .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,76px);align-items:center;padding-top:clamp(52px,6vw,92px);padding-bottom:clamp(60px,7vw,104px)}
+.h-split .shots{position:relative;padding:0 0 46px 0}
+.h-split .shots .a{aspect-ratio:4/5;object-fit:cover;width:86%;margin-left:auto;border-radius:var(--r)}
+.h-split .shots .b{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:1;object-fit:cover;border:6px solid var(--dark);border-radius:var(--r)}
+.h-split .badge{position:absolute;right:-8px;top:28px;background:var(--acc);color:var(--accInk);padding:14px 16px;border-radius:var(--r);font-weight:700;line-height:1.15;text-align:center;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.h-split .badge b{display:block;font-family:var(--fd);font-size:34px;font-weight:400}
+.h-split .badge small{font-size:12px;letter-spacing:.06em}
+.h-full{min-height:min(92vh,900px);display:flex;align-items:flex-end}
+.h-full .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.h-full::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.15) 30%,color-mix(in srgb,var(--dark) 88%,transparent) 72%,var(--dark) 100%)}
+.h-full .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:clamp(44px,5vw,72px)}
+.h-full .in{max-width:860px}
+.h-full .eyebrow{color:var(--accD);text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.h-full h1,.h-full .lede{text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.h-poster{text-align:center}
+.h-poster .wrap{padding-top:clamp(64px,8vw,120px);padding-bottom:0}
+.h-poster .lede{margin-left:auto;margin-right:auto}
+.h-poster .acts{justify-content:center}
+.h-poster .facts{max-width:860px;margin-left:auto;margin-right:auto;text-align:left}
+.h-poster .strip3{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:14px;margin-top:clamp(48px,6vw,80px);align-items:end}
+.h-poster .strip3 img{width:100%;object-fit:cover;border-radius:var(--r)}
+.h-poster .strip3 img:nth-child(1),.h-poster .strip3 img:nth-child(3){aspect-ratio:4/5}
+.h-poster .strip3 img:nth-child(2){aspect-ratio:5/4.6}
+
+/* ticker */
+.tick{background:var(--acc);color:var(--accInk);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(0,0,0,.08)}
+.tick ul{display:inline-flex;margin:0;padding:15px 0;list-style:none;animation:tick 38s linear infinite}
+.tick li{font-family:var(--fd);font-weight:400;text-transform:uppercase;font-size:21px;padding:0 26px;display:flex;align-items:center;gap:52px}
+.tick li::after{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.5}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* menu */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{min-height:46px;padding:0 20px;border:1.5px solid var(--line);background:transparent;border-radius:99px;font-weight:700;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.spin{margin-left:auto;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border:1.5px dashed var(--accT);color:var(--accT);background:transparent;border-radius:99px;font-weight:700;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.dish{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,outline-color .2s}
+.dish:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(0,0,0,.45)}
+.dish .im{overflow:hidden;aspect-ratio:4/3}
+.dish img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.dish:hover img{transform:scale(1.05)}
+.dish .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dish p{color:var(--mute);font-size:15.5px}
+.tag{align-self:flex-start;margin-top:auto;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--accT);background:color-mix(in srgb,var(--acc) 14%,transparent);padding:4px 10px;border-radius:99px}
+.grid .dish.big{grid-column:span 2;flex-direction:row}
+.grid .dish.big .im{aspect-ratio:auto;flex:1.25}
+.grid .dish.big .tx{flex:1;padding:28px;justify-content:center}
+.grid .dish.big h3{font-family:var(--fd);font-weight:400;text-transform:uppercase;font-size:clamp(26px,2.4vw,34px);line-height:1.05}
+.dish.pick{outline:3px solid var(--acc);outline-offset:3px}
+.note{margin-top:22px;font-size:14px;color:var(--mute)}
+[hidden]{display:none!important}
+
+/* week */
+.week{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.days button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 4px;border:1px solid var(--lineD);background:var(--dark2);border-radius:var(--r);cursor:pointer;min-height:76px}
+.days button b{font-size:15px}
+.days button small{font-size:11px;white-space:nowrap;color:var(--muteD);line-height:1.2;text-align:center}
+.days button[aria-selected=true]{background:var(--acc);color:var(--accInk);border-color:var(--acc)}
+.days button[aria-selected=true] small{color:inherit;opacity:.8}
+.days button.today b::after{content:"";display:block;width:5px;height:5px;border-radius:50%;background:currentColor;margin:4px auto 0}
+.day{background:var(--dark2);border:1px solid var(--lineD);border-radius:var(--r);padding:clamp(22px,3vw,34px)}
+.day h3{font-family:var(--fd);font-weight:400;text-transform:uppercase;font-size:clamp(28px,3vw,40px);line-height:1}
+.day .hrs{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:12px 0 22px;color:var(--muteD);font-weight:600}
+.day ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.day li{display:grid;grid-template-columns:86px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--lineD)}
+.day li time{font-weight:800;color:var(--accD);font-variant-numeric:tabular-nums}
+.day li p{color:var(--muteD);font-size:15.5px;margin-top:2px}
+.day .none{color:var(--muteD);border-top:1px solid var(--lineD);padding-top:16px}
+.small{font-size:13.5px;color:var(--muteD);margin-top:18px}
+
+/* play */
+.play{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:3/4;background:#000}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.86;transition:transform .7s ease,opacity .3s}
+.tile:hover img{transform:scale(1.06);opacity:.7}
+.tile .tx{position:absolute;left:0;right:0;bottom:0;padding:22px 20px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff}
+.tile p{font-size:15px;color:#ddd;margin-top:6px}
+.tile.wide{grid-column:span 2;aspect-ratio:auto}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.score{font-family:var(--fd);font-weight:400;font-size:clamp(96px,12vw,168px);line-height:.85;letter-spacing:-.03em}
+.rev .stars{color:var(--acc);display:flex;gap:2px;margin:18px 0 8px}
+.rev .src{color:var(--mute)}
+.rev .src a{color:var(--accT);font-weight:700}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.bars li{display:grid;grid-template-columns:minmax(120px,190px) 1fr 44px;gap:16px;align-items:center;font-weight:600}
+
+.bars .tr{height:12px;background:var(--paper2);border-radius:99px;overflow:hidden}
+.bars .tr i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.bars li b{font-variant-numeric:tabular-nums;color:var(--mute);text-align:right}
+
+/* party / order */
+.party{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.form{display:grid;gap:22px}
+.form label,.form .lab{display:block;font-weight:700;font-size:14px;letter-spacing:.02em;margin-bottom:8px}
+.form input,.form select,.form textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--lineD);background:var(--dark2);color:var(--on);border-radius:var(--r);font:inherit}
+.form textarea{min-height:90px;resize:vertical}
+.dark .form{color-scheme:dark}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.step{display:flex;align-items:center;border:1.5px solid var(--lineD);border-radius:var(--r);background:var(--dark2);width:max-content}
+.step button{width:52px;height:50px;border:0;background:transparent;font-size:22px;font-weight:700;cursor:pointer}
+.step output{min-width:64px;text-align:center;font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--lineD);background:transparent;border-radius:99px;font-weight:600;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--accD);color:var(--dark);border-color:var(--accD)}
+.phone{background:#f3f1ec;color:#1b1b1b;border-radius:28px;padding:20px 18px 22px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);position:sticky;top:96px}
+.phone .to{font-size:13px;color:#6b6b6b;text-align:center;padding-bottom:14px;border-bottom:1px solid #ddd}
+.phone .to b{display:block;color:#1b1b1b;font-size:15px}
+.bub{margin:18px 0 18px auto;max-width:88%;background:#2f7cf6;color:#fff;padding:12px 15px;border-radius:20px 20px 6px 20px;font-size:15.5px;line-height:1.45;white-space:pre-wrap}
+.phone .acts{margin-top:0}
+.phone .btn{flex:1}
+.phone .btn.line{color:#1b1b1b;border-color:#bbb}
+.phone .btn.line:hover{background:#1b1b1b;color:#fff;border-color:#1b1b1b}
+.hint{font-size:13px;color:#6b6b6b;margin-top:12px;text-align:center}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;grid-auto-flow:dense;gap:12px}
+.gal button{padding:0;border:0;overflow:hidden;border-radius:var(--r);cursor:zoom-in;background:#000}
+.gal button:nth-child(5n+1){grid-row:span 2}
+.gal button:nth-child(5n+3){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gal button:hover img{transform:scale(1.05)}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:min(1200px,100%);object-fit:contain}
+.lb button{position:absolute;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;cursor:pointer}
+.lb .pr{left:18px}.lb .nx{right:18px}
+.lb .x{top:26px;right:18px;transform:none}
+
+/* info */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 40px}
+.info h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accT);margin-bottom:12px}
+.info ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.info li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.info li svg{flex:none;margin-top:4px;color:var(--acc)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:stretch}
+.bigtel{display:inline-block;font-family:var(--fd);font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1;text-decoration:none;margin:22px 0 10px;color:var(--accD)}
+address{font-style:normal;font-size:19px;color:var(--muteD)}
+table{border-collapse:collapse;width:100%;margin-top:26px;max-width:440px}
+td{padding:10px 0;border-top:1px solid var(--lineD)}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.now td{color:var(--accD);font-weight:700}
+.map{min-height:380px;border-radius:var(--r);overflow:hidden;border:1px solid var(--lineD)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.25) contrast(1.05)}
+
+footer{background:#000;color:#a8a39b;padding:56px 0 36px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{margin:0 0 10px;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+footer .logo b{color:#fff}
+footer .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px solid #222;font-size:13px}
+.callbar{display:none}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;z-index:95;background:var(--ink);color:var(--paper);padding:14px 22px;border-radius:99px;font-weight:700;transition:.3s ease;pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .top nav{display:none}
+  .head,.week,.rev,.party,.visit{grid-template-columns:1fr}
+  .h-split .wrap{grid-template-columns:1fr}
+  .h-split .shots{max-width:560px}
+  .grid{grid-template-columns:1fr 1fr}
+  .play{grid-template-columns:1fr 1fr}
+  .phone{position:static}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .top .wrap{gap:12px;height:62px}
+  .top .btn{display:none}
+  .pill{margin-left:auto;font-size:13px;padding:6px 10px}
+  .logo b{font-size:21px}
+  .facts{grid-template-columns:1fr;border-top:0}
+  .facts>div,.facts>div+div{padding:12px 0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}
+  .grid{grid-template-columns:1fr}
+  .grid .dish.big{grid-column:auto;flex-direction:column}
+  .grid .dish.big .im{aspect-ratio:4/3}
+  .spin{margin-left:0}
+  .days{grid-template-columns:repeat(7,64px);overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .play{grid-template-columns:1fr 1fr;gap:10px}
+  .tile{aspect-ratio:3/4}
+  .tile.wide{grid-column:span 2;aspect-ratio:16/10}
+  .tile .tx{padding:14px}
+  .tile p{display:none}
+  .bars li{grid-template-columns:1fr 36px;gap:6px 10px}
+  .bars .tr{grid-column:1/-1;grid-row:2}
+  .row2{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .gal button:nth-child(5n+3){grid-column:span 2}
+  .h-poster .strip3{grid-template-columns:1fr 1fr}
+  .h-poster .strip3 img:nth-child(3){display:none}
+  .h-split .badge{right:0}
+  footer .cols{grid-template-columns:1fr}
+  footer{padding-bottom:96px}
+  .callbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;box-shadow:0 -8px 24px rgba(0,0,0,.18)}
+  .callbar a{height:58px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;background:var(--dark);color:var(--on);border-left:1px solid var(--lineD)}
+  .callbar a:first-child{background:var(--acc);color:var(--accInk);border:0}
+  .toast{bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview designed for Wayne’s Inn Bar &amp; Grill by AA Web Design (<a href="mailto:aawebdesignwa@gmail.com">aawebdesignwa@gmail.com</a>). This is not the bar’s official website.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><b>Wayne’s Inn</b><span>Bar &amp; Grill</span></a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#week">This week</a><a href="#party">Groups</a><a href="#visit">Hours</a></nav>
+  <span class="pill" id="pill" role="status"><i></i><span>Checking hours…</span></span>
+  <a class="btn" href="tel:+12538483466">Call</a>
+</div></header>
+
+<section class="hero h-poster"><div class="wrap">
+    <span class="eyebrow">Bar &amp; grill · East Main, Puyallup</span>
+    <h1 style="margin-top:18px">Wayne’s <em>Inn</em></h1>
+    <p class="lede">Puyallup’s karaoke bar on East Main, with darts, pool, trivia and a dance floor. Open till 2 AM, seven nights a week.</p>
+    <div class="acts"><a class="btn" href="tel:+12538483466">Call (253) 848-3466</a><a class="btn line" href="#menu">See the menu</a></div>
+    <dl class="facts">
+      <div><dt>Today</dt><dd id="todayH">–</dd></div>
+      <div><dt>On Google</dt><dd><span class="stars" role="img" aria-label="4 out of 5 stars"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g040"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g040)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g140"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g140)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g240"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g240)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g340"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g340)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g440"><stop offset="0%" stop-color="currentColor"/><stop offset="0%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g440)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg></span><br>4 from 485 reviews</dd></div>
+      <div><dt>Find us</dt><dd>1902 E Main Ave<br>Puyallup</dd></div>
+    </dl>
+    <div class="strip3"><img src="https://images.unsplash.com/photo-1616811650337-e8351bc7a0a0?auto=format&fit=crop&w=600&q=70" alt="A glowing neon bar sign"><img src="https://images.unsplash.com/photo-1788045367011-dd69175de012?auto=format&fit=crop&w=1000&q=70" alt="A microphone ready for karaoke" loading="lazy"><img src="https://images.unsplash.com/photo-1744338943173-f1b72579e5ac?auto=format&fit=crop&w=600&q=70" alt="A dartboard on the wall" loading="lazy"></div>
+  </div></section>
+<div class="tick" aria-hidden="true"><ul><li>Karaoke</li><li>Darts</li><li>Pool tables</li><li>Trivia night</li><li>Dance floor</li><li>The game on</li><li>Live music</li><li>Karaoke</li><li>Darts</li><li>Pool tables</li><li>Karaoke</li><li>Darts</li><li>Pool tables</li><li>Trivia night</li><li>Dance floor</li><li>The game on</li><li>Live music</li><li>Karaoke</li><li>Darts</li><li>Pool tables</li></ul></div>
+<section class="band" id="menu"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">The menu</span><h2>What people come back for</h2></div><p>Built from what reviewers order and write about most. The full menu and prices would sit right here.</p></div>
+  <div class="tabs" role="tablist" aria-label="Menu sections"><button type="button" role="tab" aria-selected="true" data-tab="0">Food</button><button type="button" role="tab" aria-selected="false" data-tab="1">Drinks</button><button type="button" class="spin" id="spin">Can’t decide? Spin</button></div>
+  <div class="grid" data-panel="0"><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1778449665117-2c607bbc7415?auto=format&fit=crop&w=1100&q=70" alt="Mac n cheese bites"></div><div class="tx"><h3>Mac n cheese bites</h3><p>Fried golden. Order two.</p><span class="tag">Mentioned in 2 reviews</span></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=70" alt="Cheeseburger"></div><div class="tx"><h3>Cheeseburger</h3><p>Off the grill, with fries or tots.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1766589221224-636d6113b5f8?auto=format&fit=crop&w=700&q=70" alt="Wings"></div><div class="tx"><h3>Wings</h3><p>Bone-in, tossed in the sauce you pick.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1570466199120-80bba1eabad7?auto=format&fit=crop&w=700&q=70" alt="Nachos"></div><div class="tx"><h3>Nachos</h3><p>Loaded and built for the table.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1778449736460-9a8f2117571a?auto=format&fit=crop&w=700&q=70" alt="Philly cheesesteak"></div><div class="tx"><h3>Philly cheesesteak</h3><p>Shaved beef, onions and melted cheese.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=70" alt="Basket of fries"></div><div class="tx"><h3>Basket of fries</h3><p>Hot, salty and gone in minutes.</p></div></article></div>
+  <div class="grid" data-panel="1" hidden><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1779635593390-8b478382885f?auto=format&fit=crop&w=1100&q=70" alt="Cocktails"></div><div class="tx"><h3>Cocktails</h3><p>Well drinks and house favorites.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1758380742009-163a0deee80e?auto=format&fit=crop&w=700&q=70" alt="Pints on tap"></div><div class="tx"><h3>Pints on tap</h3><p>Cold draft beer, local and domestic.</p></div></article><article class="dish"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1767541865141-e4abf72e9dbc?auto=format&fit=crop&w=700&q=70" alt="Whiskey"></div><div class="tx"><h3>Whiskey</h3><p>Neat, on the rocks or mixed.</p></div></article></div>
+  <p class="note">Preview only. Items with a review count come from Google reviews; the full menu and prices would be added with the owner.</p>
+</div></section>
+<section class="band dark" id="week"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">This week</span><h2>What’s on, night by night</h2></div><p>Tap a day to see the hours and what’s happening. Today is marked, and the hours update live.</p></div>
+  <div class="week rv">
+    <div><div class="days" role="tablist" aria-label="Days of the week" id="days"></div><p class="small">Example lineup for the preview. Wayne’s Inn would set its own nights.</p></div>
+    <div class="day" id="day" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band" id="play" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Between rounds</span><h2>Something to do besides drink</h2></div><p>From the features listed on Google and the things reviewers bring up.</p></div>
+  <div class="play"><div class="tile rv wide"><img loading="lazy" src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=800&q=70" alt="A microphone ready for karaoke"><div class="tx"><h3>Karaoke</h3><p>Pick a song, take the mic, own the room.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1744338943173-f1b72579e5ac?auto=format&fit=crop&w=800&q=70" alt="A dartboard on the wall"><div class="tx"><h3>Darts</h3><p>A board on the wall and room to throw.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1627257060697-acfbecf5d9a2?auto=format&fit=crop&w=800&q=70" alt="A pool table under low lights"><div class="tx"><h3>Pool tables</h3><p>Grab a cue and put your name on the board.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1570937943292-a574bd5bc722?auto=format&fit=crop&w=800&q=70" alt="A trivia night sign"><div class="tx"><h3>Trivia night</h3><p>Bring a team, a team name and a pencil.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1771196888811-cc164e759780?auto=format&fit=crop&w=800&q=70" alt="A disco ball over the bar"><div class="tx"><h3>Dance floor</h3><p>Room to move when the music’s right.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1671368913134-c211bc02487f?auto=format&fit=crop&w=800&q=70" alt="Fans watching the game on the bar TVs"><div class="tx"><h3>The game on</h3><p>Seahawks Sundays and the big games on the TVs.</p></div></div><div class="tile rv"><img loading="lazy" src="https://images.unsplash.com/photo-1779455660544-2024e2cf3319?auto=format&fit=crop&w=800&q=70" alt="A musician playing in a bar"><div class="tx"><h3>Live music</h3><p>Local musicians playing right in the bar.</p></div></div></div>
+</div></section>
+<section class="band" id="reviews" style="background:var(--paper2)"><div class="wrap rev">
+  <div class="rv">
+    <span class="eyebrow">On Google</span>
+    <div class="score" style="margin-top:18px">4</div>
+    <span class="stars" role="img" aria-label="4 out of 5 stars"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g040"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g040)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g140"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g140)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g240"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g240)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g340"><stop offset="100%" stop-color="currentColor"/><stop offset="100%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g340)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g440"><stop offset="0%" stop-color="currentColor"/><stop offset="0%" stop-color="currentColor" stop-opacity=".22"/></linearGradient></defs><path fill="url(#g440)" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z"/></svg></span>
+    <p class="src">From 485 Google reviews. <a href="https://www.google.com/maps?cid=13629777111836389513" target="_blank" rel="noopener">Read them</a></p>
+  </div>
+  <div class="rv">
+    <h2 style="font-size:clamp(28px,3vw,40px);margin-bottom:26px">What reviewers bring up most</h2>
+    <ul class="bars" id="bars"><li><span>Karaoke</span><span class="tr"><i data-w="100"></i></span><b>31</b></li><li><span>Darts</span><span class="tr"><i data-w="52"></i></span><b>16</b></li><li><span>Pool tables</span><span class="tr"><i data-w="29"></i></span><b>9</b></li><li><span>Trivia</span><span class="tr"><i data-w="19"></i></span><b>6</b></li><li><span>Live music</span><span class="tr"><i data-w="10"></i></span><b>3</b></li><li><span>Outdoor area</span><span class="tr"><i data-w="10"></i></span><b>3</b></li><li><span>Dance floor</span><span class="tr"><i data-w="10"></i></span><b>3</b></li><li><span>Seahawks games</span><span class="tr"><i data-w="6"></i></span><b>2</b></li></ul><p class="note">Number of Google reviews that mention each topic.</p>
+  </div>
+</div></section>
+<section class="band dark" id="party"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Groups and parties</span><h2>Bring the whole crew</h2></div><p>Birthdays, work drinks, game day or the team after league night. Fill this in and it writes the text for you.</p></div>
+  <div class="party">
+    <form class="form" id="pf" onsubmit="return false">
+      <div class="row2">
+        <div><label for="pn">Your name</label><input id="pn" autocomplete="name" placeholder="First name"></div>
+        <div><label for="pd">Date</label><input id="pd" type="date"></div>
+      </div>
+      <div class="row2">
+        <div><span class="lab" id="gl">Group size</span><div class="step" role="group" aria-labelledby="gl"><button type="button" data-d="-1" aria-label="Fewer people">−</button><output id="gs" aria-live="polite">8</output><button type="button" data-d="1" aria-label="More people">+</button></div></div>
+        <div><label for="pt">Arriving around</label><select id="pt"></select></div>
+      </div>
+      <div><span class="lab">What’s the occasion?</span><div class="chips" id="oc"><button type="button" aria-pressed="true">Birthday</button><button type="button" aria-pressed="false">Karaoke night</button><button type="button" aria-pressed="false">Game day</button><button type="button" aria-pressed="false">Work drinks</button><button type="button" aria-pressed="false">Just because</button></div></div>
+      <div><label for="px">Anything else?</label><textarea id="px" placeholder="Need a few tables together, food for the group, the game on…"></textarea></div>
+    </form>
+    <div class="phone rv">
+      <div class="to">New message<b>Wayne’s Inn · (253) 848-3466</b></div>
+      <div class="bub" id="msg"></div>
+      <div class="acts"><a class="btn" id="smsBtn" href="sms:+12538483466">Text it</a><button class="btn line" type="button" id="cpBtn">Copy</button></div>
+      <p class="hint">Opens your messages app with the text filled in. Or call <a href="tel:+12538483466">(253) 848-3466</a>.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band" id="photos"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Photos</span><h2>A look inside</h2></div><p>Placeholder photos for the preview. The owner’s own photos would replace them.</p></div>
+  <div class="gal" id="gal"><button type="button" data-i="0" aria-label="Open photo: A glowing neon bar sign"><img loading="lazy" src="https://images.unsplash.com/photo-1616811650337-e8351bc7a0a0?auto=format&fit=crop&w=800&q=70" alt="A glowing neon bar sign"></button><button type="button" data-i="1" aria-label="Open photo: Mozzarella sticks"><img loading="lazy" src="https://images.unsplash.com/photo-1778449665117-2c607bbc7415?auto=format&fit=crop&w=800&q=70" alt="Mozzarella sticks"></button><button type="button" data-i="2" aria-label="Open photo: A cheeseburger"><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=70" alt="A cheeseburger"></button><button type="button" data-i="3" aria-label="Open photo: Chicken wings with dipping sauce"><img loading="lazy" src="https://images.unsplash.com/photo-1766589221224-636d6113b5f8?auto=format&fit=crop&w=800&q=70" alt="Chicken wings with dipping sauce"></button><button type="button" data-i="4" aria-label="Open photo: A bartender making a cocktail"><img loading="lazy" src="https://images.unsplash.com/photo-1779635593390-8b478382885f?auto=format&fit=crop&w=800&q=70" alt="A bartender making a cocktail"></button><button type="button" data-i="5" aria-label="Open photo: A cold pint of beer"><img loading="lazy" src="https://images.unsplash.com/photo-1758380742009-163a0deee80e?auto=format&fit=crop&w=800&q=70" alt="A cold pint of beer"></button><button type="button" data-i="6" aria-label="Open photo: Whiskey over ice"><img loading="lazy" src="https://images.unsplash.com/photo-1767541865141-e4abf72e9dbc?auto=format&fit=crop&w=800&q=70" alt="Whiskey over ice"></button><button type="button" data-i="7" aria-label="Open photo: A microphone ready for karaoke"><img loading="lazy" src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=800&q=70" alt="A microphone ready for karaoke"></button></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">Good to know</span><h2>Before you come in</h2></div><p>From the Wayne’s Inn Google listing and what reviewers point out.</p></div>
+  <div class="info rv"><div><h3>Accessibility</h3><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Wheelchair accessible entrance</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Wheelchair accessible parking lot</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Wheelchair accessible restroom</span></li></ul></div><div><h3>Reviewers point out</h3><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Karaoke · mentioned in 31 reviews</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Dance floor · mentioned in 3 reviews</span></li></ul></div><div><h3>Good to know</h3><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Sports on TV</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>American food</span></li></ul></div></div>
+</div></section>
+<section class="band dark" id="visit"><div class="wrap visit">
+  <div class="rv">
+    <span class="eyebrow">Visit</span>
+    <h2 style="margin-top:14px">Come on in</h2>
+    <a class="bigtel" href="tel:+12538483466">(253) 848-3466</a>
+    <address>1902 E Main Ave<br>Puyallup, WA 98372</address>
+    <table aria-label="Opening hours"><tbody><tr data-d="1"><td>Monday</td><td>3 PM – 2 AM</td></tr><tr data-d="2"><td>Tuesday</td><td>11 AM – 2 AM</td></tr><tr data-d="3"><td>Wednesday</td><td>11 AM – 2 AM</td></tr><tr data-d="4"><td>Thursday</td><td>11 AM – 2 AM</td></tr><tr data-d="5"><td>Friday</td><td>11 AM – 2 AM</td></tr><tr data-d="6"><td>Saturday</td><td>10 AM – 2 AM</td></tr><tr data-d="0"><td>Sunday</td><td>10 AM – 2 AM</td></tr></tbody></table>
+    <div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Wayne%E2%80%99s%20Inn%20Bar%20%26%20Grill%2C%201902%20E%20Main%20Ave%2C%20Puyallup%2C%20WA%2098372" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+12538483466">Call</a></div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Map showing Wayne’s Inn Bar &amp; Grill" src="https://www.google.com/maps?q=Wayne%E2%80%99s%20Inn%20Bar%20%26%20Grill%2C%201902%20E%20Main%20Ave%2C%20Puyallup%2C%20WA%2098372&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#"><b>Wayne’s Inn</b><span>Bar &amp; Grill</span></a><p style="margin-top:14px;max-width:24em">Bar and grill on East Main Avenue in Puyallup, Washington.</p></div>
+    <div><h4>Visit</h4><p>1902 E Main Ave<br>Puyallup, WA 98372</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12538483466">(253) 848-3466</a></p></div>
+    <div><h4>Hours</h4><p>Mon 3 PM–2 AM<br>Tue–Fri 11 AM–2 AM<br>Sat–Sun 10 AM–2 AM</p></div>
+  </div>
+  <div class="fine"><span>© <span id="y">2026</span> Wayne’s Inn Bar &amp; Grill</span><span>Preview by AA Web Design</span></div>
+</div></footer>
+
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+12538483466">Call</a><a href="#party">Groups</a><a href="https://www.google.com/maps/dir/?api=1&destination=Wayne%E2%80%99s%20Inn%20Bar%20%26%20Grill%2C%201902%20E%20Main%20Ave%2C%20Puyallup%2C%20WA%2098372" target="_blank" rel="noopener">Directions</a></nav>
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><img alt=""><button class="pr" type="button" aria-label="Previous photo">‹</button><button class="nx" type="button" aria-label="Next photo">›</button><button class="x" type="button" aria-label="Close">×</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!-- Photos: Unsplash (free license). -->
+<script>
+{
+  const D = {"H":[[[600,1560]],[[900,1560]],[[660,1560]],[[660,1560]],[[660,1560]],[[660,1560]],[[600,1560]]],"W":[[["10 AM","Game day","Football on every screen, wings by the dozen."]],[["5:15 PM","Monday night game","The late game, with the sound on."]],[["7 PM","Trivia night","Teams up to six. Bragging rights to the winners."]],[["7 PM","Pool night","Bring a partner, the tables are yours."],["7 PM","Darts","Open boards all night."]],[["9 PM","Karaoke","Sign-up sheet at the bar."]],[["8 PM","Live music","Local band on from 8."]],[["8 PM","Live music","Saturday night set."],["9 PM","Karaoke","Saturday night, full song list."]]],"name":"Wayne’s Inn","coffee":false,"menu":[["Mac n cheese bites","Cheeseburger","Wings","Nachos","Philly cheesesteak","Basket of fries"],["Cocktails","Pints on tap","Whiskey"]],"gal":[["1616811650337-e8351bc7a0a0","A glowing neon bar sign"],["1778449665117-2c607bbc7415","Mozzarella sticks"],["1561758033-d89a9ad46330","A cheeseburger"],["1766589221224-636d6113b5f8","Chicken wings with dipping sauce"],["1779635593390-8b478382885f","A bartender making a cocktail"],["1758380742009-163a0deee80e","A cold pint of beer"],["1767541865141-e4abf72e9dbc","Whiskey over ice"],["1507676184212-d03ab07a01bf","A microphone ready for karaoke"]]};
+  const $ = id => document.getElementById(id);
+  const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const fmt = m => { m = ((m % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return (m === 0 ? '12' : (h % 12 || 12)) + (mm ? ':' + String(mm).padStart(2, '0') : '') + (h < 12 ? ' AM' : ' PM'); };
+  const fmtR = r => r.length ? r.map(([o, c]) => (o === 0 && c === 1440) ? 'Open 24 hours' : fmt(o) + ' – ' + fmt(c)).join(', ') : 'Closed';
+  const now = () => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+    return { d: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), m: (+p.hour % 24) * 60 + +p.minute };
+  };
+  const status = () => {
+    const n = now(), H = D.H, y = (n.d + 6) % 7;
+    for (const [o, c] of H[y]) if (c > 1440 && n.m + 1440 < c) return { open: true, until: c, d: n.d };
+    for (const [o, c] of H[n.d]) if (n.m >= o && n.m < c) return { open: true, until: c, d: n.d };
+    for (const [o] of H[n.d]) if (o > n.m) return { open: false, next: 'today at ' + fmt(o), short: 'opens ' + fmt(o), d: n.d };
+    for (let i = 1; i <= 7; i++) { const d = (n.d + i) % 7; if (H[d].length) return { open: false, next: (i === 1 ? 'tomorrow' : DAYS[d]) + ' at ' + fmt(H[d][0][0]), short: 'opens ' + (i === 1 ? 'tomorrow' : DAYS[d].slice(0, 3)) + ' ' + fmt(H[d][0][0]), d: n.d }; }
+    return { open: false, next: '', short: '', d: n.d };
+  };
+  const left = c => { const n = now(); let m = c - n.m; if (m < 0) m += 1440; const h = Math.floor(m / 60); return h ? h + ' hr ' + (m % 60) + ' min' : (m % 60) + ' min'; };
+  const paint = () => {
+    const s = status();
+    const pill = $('pill');
+    pill.classList.toggle('open', s.open);
+    pill.querySelector('span').textContent = s.open ? 'Open · until ' + fmt(s.until) : 'Closed · ' + s.short;
+    $('todayH').textContent = s.open ? 'Open now, until ' + fmt(s.until) : (D.H[s.d].length ? 'Closed now, ' + s.short : 'Closed today');
+    document.querySelectorAll('#visit tr').forEach(r => r.classList.toggle('now', +r.dataset.d === s.d));
+    if (window.__day !== undefined) drawDay(window.__day);
+  };
+
+  // week planner
+  const days = $('days');
+  const drawDay = d => {
+    window.__day = d;
+    const s = status(), isToday = d === s.d, W = D.W[d] || [];
+    days.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', String(+b.dataset.d === d)));
+    $('day').innerHTML = '<h3>' + (isToday ? 'Today, ' : '') + DAYS[d] + '</h3><div class="hrs"><span>' + fmtR(D.H[d]) + '</span>' +
+      (isToday ? '<span class="pill ' + (s.open ? 'open' : '') + '" style="border-color:currentColor"><i></i>' + (s.open ? 'Open now · ' + left(s.until) + ' left' : 'Closed now · ' + s.short) + '</span>' : '') + '</div>' +
+      (!D.H[d].length ? '<p class="none">Closed. See you tomorrow.</p>' : W.length ? '<ul>' + W.map(w => '<li><time>' + w[0] + '</time><div><b>' + w[1] + '</b><p>' + w[2] + '</p></div></li>').join('') + '</ul>' : '<p class="none">A regular night: cold drinks, good company, and the usual crowd.</p>');
+  };
+  if (days && D.W) {
+    days.innerHTML = [1, 2, 3, 4, 5, 6, 0].map(d => '<button type="button" role="tab" data-d="' + d + '"><b>' + DAYS[d].slice(0, 3) + '</b><small>' + (D.H[d].length ? fmtR(D.H[d]).replace(/ – /g, '–').replace(/:00/g, '').replace(/ (AM|PM)/g, (x, a) => a[0].toLowerCase()) : 'Closed') + '</small></button>').join('');
+    const td = status().d;
+    days.querySelector('[data-d="' + td + '"]').classList.add('today');
+    days.addEventListener('click', e => { const b = e.target.closest('button'); if (b) drawDay(+b.dataset.d); });
+    drawDay(td);
+  }
+  paint(); setInterval(paint, 30000);
+
+  // menu tabs + spin
+  const tabs = document.querySelectorAll('[data-tab]');
+  const show = i => { tabs.forEach(t => t.setAttribute('aria-selected', String(+t.dataset.tab === i))); document.querySelectorAll('[data-panel]').forEach(p => p.hidden = +p.dataset.panel !== i); };
+  tabs.forEach(t => t.addEventListener('click', () => show(+t.dataset.tab)));
+  const toast = (t) => { const el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('on'), 2600); };
+  $('spin').addEventListener('click', () => {
+    const all = []; document.querySelectorAll('[data-panel]').forEach(p => p.querySelectorAll('.dish').forEach(d => all.push([+p.dataset.panel, d])));
+    const [ti] = all[0]; let k = 0, steps = 12 + Math.floor(Math.random() * all.length);
+    const tick = () => {
+      document.querySelectorAll('.dish.pick').forEach(x => x.classList.remove('pick'));
+      const [pi, el] = all[k % all.length]; show(pi); el.classList.add('pick');
+      if (--steps > 0) { k++; setTimeout(tick, 60 + (12 - Math.min(12, steps)) * 22); }
+      else { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); toast((D.coffee ? 'Today’s pick: ' : 'Tonight: ') + el.querySelector('h3').textContent); }
+    };
+    tick();
+  });
+
+  // reveal + bars
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); e.target.querySelectorAll('[data-w]').forEach(i => i.style.width = i.dataset.w + '%'); io.unobserve(e.target); } }), { threshold: .15 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // message builder (party or coffee order)
+  const msg = $('msg'), sms = $('smsBtn');
+  const setMsg = t => { msg.textContent = t; sms.href = 'sms:+12538483466?&body=' + encodeURIComponent(t); };
+  if ($('pf')) {
+    const pd = $('pd'), pt = $('pt'), gs = $('gs');
+    const t0 = new Date(); const fri = new Date(t0); fri.setDate(t0.getDate() + ((5 - t0.getDay() + 7) % 7 || 7));
+    const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    pd.value = iso(fri); pd.min = iso(t0);
+    for (let m = 11 * 60; m <= 22 * 60; m += 30) pt.insertAdjacentHTML('beforeend', '<option' + (m === 19 * 60 ? ' selected' : '') + '>' + fmt(m) + '</option>');
+    let n = 8;
+    const upd = () => {
+      const occ = [...document.querySelectorAll('#oc [aria-pressed=true]')].map(b => b.textContent.toLowerCase());
+      const d = pd.value ? new Date(pd.value + 'T12:00') : null;
+      const ds = d ? d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : 'a date to be decided';
+      const name = $('pn').value.trim();
+      setMsg('Hi! ' + (name ? 'This is ' + name + '. ' : '') + 'I’d like to bring a group of ' + n + ' to ' + D.name + ' on ' + ds + ' around ' + pt.value + (occ.length ? ' for a ' + occ.join(' and ') : '') + '. ' + ($('px').value.trim() ? $('px').value.trim() + ' ' : '') + 'Can you fit us in?');
+    };
+    document.querySelector('.step').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (!b) return; n = Math.max(2, Math.min(60, n + +b.dataset.d)); gs.textContent = n; upd(); });
+    $('oc').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); upd(); });
+    $('pf').addEventListener('input', upd); $('pf').addEventListener('change', upd); upd();
+  }
+  if ($('of')) {
+    let sh = 0;
+    const pick = id => [...document.querySelectorAll('#' + id + ' [aria-pressed=true]')].map(b => b.textContent);
+    const upd = () => {
+      const fl = pick('oFlav'), milk = pick('oMilk')[0], drink = pick('oDrink')[0];
+      const name = $('on').value.trim();
+      const usesMilk = !/Americano|Energy|Smoothie|Cold brew/.test(drink);
+      setMsg('Hi! Pickup order' + (name ? ' (name: ' + name + ')' : '') + ': ' + pick('oSize')[0] + ' ' + pick('oTemp')[0].toLowerCase() + ' ' + drink.toLowerCase() + (usesMilk && milk && milk !== 'None' ? ', ' + milk.toLowerCase() + ' milk' : '') + (fl.length ? ', ' + fl.join(' + ').toLowerCase() : '') + (sh ? ', ' + sh + ' extra shot' + (sh > 1 ? 's' : '') : '') + '. On my way!');
+    };
+    document.querySelectorAll('#of .chips').forEach(c => c.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (c.hasAttribute('data-one')) c.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); else b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); upd(); }));
+    document.querySelector('#of .step').addEventListener('click', e => { const b = e.target.closest('[data-s]'); if (!b) return; sh = Math.max(0, Math.min(4, sh + +b.dataset.s)); $('osh').textContent = sh; upd(); });
+    $('on').addEventListener('input', upd); upd();
+  }
+  $('cpBtn').addEventListener('click', () => { const t = msg.textContent; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Message copied'), () => toast('Select the text to copy it')); });
+
+  // gallery lightbox
+  const lb = $('lb'), big = lb.querySelector('img'); let gi = 0;
+  const open = i => { gi = (i + D.gal.length) % D.gal.length; big.src = 'https://images.unsplash.com/photo-' + D.gal[gi][0] + '?auto=format&fit=crop&w=1600&q=75'; big.alt = D.gal[gi][1]; lb.classList.add('on'); };
+  if ($('gal')) $('gal').addEventListener('click', e => { const b = e.target.closest('button'); if (b) open(+b.dataset.i); });
+  lb.addEventListener('click', e => { if (e.target.closest('.pr')) open(gi - 1); else if (e.target.closest('.nx')) open(gi + 1); else lb.classList.remove('on'); });
+  document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lb.classList.remove('on'); if (e.key === 'ArrowLeft') open(gi - 1); if (e.key === 'ArrowRight') open(gi + 1); });
+  let sx = null; lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true }); lb.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) open(gi + (dx < 0 ? 1 : -1)); sx = null; });
+  $('y').textContent = new Date().getFullYear();
+}</script>
+</body>
+</html>
